@@ -4,7 +4,7 @@
   --bg: #151b23;
 
   /* main container */
-  --main-container-bg: #212830;
+  --main-container-bg: #1a1f25;
   --main-container-border: 1px solid rgb(255, 255, 255, 0.15);
 
   /* font families */
@@ -47,7 +47,7 @@ body {
   display: flex;
   margin-top: 30px;
   height: 115px;
-  padding: 0 15px 0 25px;
+  padding: 0 15px 10px 25px;
   color: var(--text);
   justify-content: space-between;
 }
