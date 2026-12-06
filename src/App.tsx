@@ -2,7 +2,6 @@ import { BrowserRouter } from "react-router";
 import * as C from "./components";
 import "./App.css";
 import topBanner from "./assets/top-banner.png";
-import bottomBanner from "./assets/bottom-banner.png";
 
 function App() {
   return (
@@ -22,16 +21,20 @@ function App() {
       </div>
 
       <div className="page-body">
+        
+        {/* flex container wrapper */}
         <div className="banner">
-          <img src={topBanner} />
+            {/* two flex child containers */}
+            <div><img src={topBanner} /></div>
+            <div><C.SectionBox data={{title: "Title", about: "here goes some info about the section"}}/></div>
         </div>
+
 
         <div className="content-slot">
           <C.Content />
         </div>
 
         <div className="page-body-close">
-          <img src={bottomBanner} />
         </div>
       </div>
 

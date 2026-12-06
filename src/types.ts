@@ -11,3 +11,8 @@ export interface Products extends MediaItem {
 export interface News extends MediaItem {
   date: string;
 }
+
+export interface SectionBox {
+  title: string;
+  about: string;
+}

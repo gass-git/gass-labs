@@ -1,7 +1,9 @@
 :root {
   --text: #dbdee3;
   --text-h: #07f540;
-  --bg: #151b23;
+  --bg: #151b23; 
+  --light-black: #1d1d1d;
+
 
   /* main container */
   --main-container-bg: #1a1f25;
@@ -64,9 +66,18 @@ body {
 }
 
 .banner {
+  display: flex;
   color: white;
   overflow: hidden;
-  height: 254px;
+  height: 300px;
+  background-color: var(--light-black);
+  border-bottom: var(--main-container-border);
+}
+
+.banner > div{
+  border:2px solid rgb(216, 234, 10);
+  font-size: 50px;
+  flex:1;
 }
 
 .content-slot {
@@ -75,7 +86,9 @@ body {
 }
 
 .page-body-close {
-  height: 90px;
+  height: 70px;
+  background-color: var(--light-black);
+  border-top: var(--main-container-border);
 }
 
 .footer-slot {
