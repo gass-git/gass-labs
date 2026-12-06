@@ -3,9 +3,9 @@ import { useNavigate, useLocation } from "react-router";
 
 export default function Nav() {
   const sections = [
-    { key: "news", sectionTitle: "on the burner" },
-    { key: "products", sectionTitle: "it's all about the fun" },
-    { key: "about", sectionTitle: "baked by humans" },
+    { key: "news", sectionTitle: "On the burner." },
+    { key: "products", sectionTitle: "It's all about the experience." },
+    { key: "about", sectionTitle: "Baked by humans." },
   ];
 
   const navigate = useNavigate();

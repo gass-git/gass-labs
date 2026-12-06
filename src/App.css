@@ -75,7 +75,6 @@ body {
 }
 
 .banner > div{
-  border:2px solid rgb(216, 234, 10);
   font-size: 50px;
   flex:1;
 }

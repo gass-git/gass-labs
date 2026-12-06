@@ -1,11 +1,14 @@
-import { BrowserRouter } from "react-router";
+import { BrowserRouter, useLocation, useParams } from "react-router";
 import * as C from "./components";
 import "./App.css";
 import topBanner from "./assets/top-banner.png";
 
-function App() {
-  return (
-    <BrowserRouter basename="">
+function AppContent() {
+  const location = useLocation();
+  const { sectionTitle } = location.state || {};
+  const { key } = useParams();
+
+  return <>
       <div className="top-bar">
         <div>
           <C.Brand />
@@ -15,32 +18,32 @@ function App() {
         </div>
       </div>
 
-      {/* TODO: expand when clicking on top right menu icon (small screens) */}
       <div className="nav-drawer">
         <C.NavDrawer />
       </div>
-
       <div className="page-body">
-        
-        {/* flex container wrapper */}
         <div className="banner">
-            {/* two flex child containers */}
-            <div><img src={topBanner} /></div>
-            <div><C.SectionBox data={{title: "Title", about: "here goes some info about the section"}}/></div>
-        </div>
-
-
-        <div className="content-slot">
-          <C.Content />
-        </div>
-
-        <div className="page-body-close">
-        </div>
+          <div><img src={topBanner} /></div>
+          <div><C.SectionBox data={{ title: location.pathname.slice(1), about: sectionTitle }} /></div>
       </div>
 
-      <div className="footer-slot">
-        <C.Footer />
+
+      <div className="content-slot">
+        <C.Content />
       </div>
+
+      <div className="page-body-close">
+      </div>
+    </div><div className="footer-slot">
+      <C.Footer />
+    </div>
+    </>
+}
+
+function App() {
+  return (
+    <BrowserRouter basename="">
+      <AppContent />
     </BrowserRouter>
   );
 }

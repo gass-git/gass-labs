@@ -1,8 +1,17 @@
+.centerContent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+}
+
 .wrapper{
-    border:1px solid white;
+    width: 250px;
+    height: 150px;
 }
 
 .title{
+    text-transform: capitalize;
     color: var(--text-h);
     font-family: var(--nav);
     font-size: 2.3rem;
@@ -13,4 +22,5 @@
     color: var(--text);
     font-family: var(--paragraph);
     font-size: 1.1rem;
+    padding-left:4px;
 }

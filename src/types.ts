@@ -13,6 +13,6 @@ export interface News extends MediaItem {
 }
 
 export interface SectionBox {
-  title: string;
+  title: string | undefined;
   about: string;
 }
