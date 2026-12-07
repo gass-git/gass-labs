@@ -1,12 +1,11 @@
-import { BrowserRouter, useLocation, useParams } from "react-router";
+import { BrowserRouter, useLocation } from "react-router";
 import * as C from "./components";
 import "./App.css";
 import topBanner from "./assets/top-banner.png";
 
 function AppContent() {
   const location = useLocation();
-  const { sectionTitle } = location.state || {};
-  const { key } = useParams();
+  const { name: routeName, about: routeAbout } = location.state || {};
 
   return <>
       <div className="top-bar">
@@ -24,7 +23,7 @@ function AppContent() {
       <div className="page-body">
         <div className="banner">
           <div><img src={topBanner} /></div>
-          <div><C.SectionBox data={{ title: location.pathname.slice(1), about: sectionTitle }} /></div>
+          <div><C.SectionBox data={{ title: routeName, about: routeAbout }} /></div>
       </div>
 
 
