@@ -1,4 +1,4 @@
-import S from "./styles/NewsMedia.module.css";
+import S from "./styles/LatestNews.module.css";
 import type { News } from "../types";
 import { useState } from "react";
 
@@ -28,7 +28,7 @@ export default function LatestNews({ data }: { data: News }) {
           </div>
           <div className={S.textWrapper}>{getContent(showAll)}</div>
         </div>
-        <div className={S.readMoreLabel}>read more</div>
+        <div className={S.readMoreLabel}>Read more</div>
       </div>
     </div>
   );

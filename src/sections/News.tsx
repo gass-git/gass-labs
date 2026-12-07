@@ -7,8 +7,15 @@ export default function News() {
   const latestNewsData = getNews()[0];
 
   return (
-    <div className={S.wrapper}>
+    <div className={S.mainWrapper}>
       <LatestNews data={latestNewsData} />
+
+      <div className={S.earlierNews}>
+        <div>asd</div>
+        <div>asd</div>
+        <div>asd</div>
+        <div>asd</div>
+      </div>
     </div>
   );
 }

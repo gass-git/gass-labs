@@ -1,8 +1,7 @@
 .itemContainer {
   flex: 1;
-  margin: 50px 30px 40px 30px;
   padding: 30px;
-  border-radius: 15px;
+  border-radius: var(--border-radius);
   border: var(--border-01);
   background-color: var(--light-black);
 }
