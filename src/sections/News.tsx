@@ -1,13 +1,14 @@
 import S from "./styles/News.module.css";
-import NewsMedia from "../content-blocks/NewsMedia";
+
 import { getNews } from "../content";
+import LatestNews from "../content-blocks/LatestNews";
 
 export default function News() {
+  const latestNewsData = getNews()[0];
+
   return (
     <div className={S.wrapper}>
-      {getNews().map((data, index) => (
-        <NewsMedia data={data} mediaSide="left" key={index} />
-      ))}
+      <LatestNews data={latestNewsData} />
     </div>
   );
 }

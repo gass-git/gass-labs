@@ -6,31 +6,37 @@ export default function Nav() {
   const navigate = useNavigate();
   const location = useLocation();
   const routes = [
-    {path: ["/", "/news"], name:"news", about: "On the burner." },
-    {path: ["/products"], name: "products",  about: "It's all about the experience." },
-    {path: ["/about"], name: "about", about: "Baked by humans." },
+    { path: ["/", "/news"], name: "news", about: "On the burner." },
+    {
+      path: ["/products"],
+      name: "products",
+      about: "It's all about the experience.",
+    },
+    { path: ["/about"], name: "about", about: "Baked by humans." },
   ];
 
   useEffect(() => {
-    updateNavData(0)
-  }, [])
+    updateNavData(0);
+  }, []);
 
   function updateNavData(i: number) {
-    const { path, name, about } = routes[i]
+    const { path, name, about } = routes[i];
     navigate(path[0], { state: { name: name, about: about } });
   }
 
   return (
     <div className={S.container}>
-      {routes.map((el, i) => 
+      {routes.map((el, i) => (
         <div
           onClick={() => updateNavData(i)}
-          className={routes[i].path.includes(location.pathname) ? S.selected : ""}
+          className={
+            routes[i].path.includes(location.pathname) ? S.selected : ""
+          }
           key={el.path[0]}
         >
           {routes[i].name}
         </div>
-      )}
+      ))}
     </div>
   );
 }
