@@ -3,38 +3,3 @@
   padding: 20px;
   flex: 1;
 }
-
-.earlierNews {
-  margin: 50px 0 0 0;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  row-gap: 30px;
-  column-gap: 30px;
-}
-
-.earlierNews > div {
-  padding: 30px;
-  border: var(--border-01);
-  border-radius: var(--border-radius);
-  height: 300px;
-  background-color: var(--light-black);
-}
-
-.earlierNews > div .title {
-  color: var(--text);
-  font-family: var(--heading);
-  font-size: 1.4rem;
-}
-
-.earlierNews > div .subtitle {
-  color: var(--subtitle);
-  font-family: var(--paragraph);
-  font-size: 0.9rem;
-  text-transform: uppercase;
-}
-
-.earlierNews > div .content {
-  color: var(--text);
-  font-family: var(--paragraph);
-  font-size: 1rem;
-}
