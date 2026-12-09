@@ -10,7 +10,11 @@ export default function introBox(){
   
         <div className={S.introBody}>
           <div className={S.textWrapper}>
-            <p>We build software and are currently based in Hungary. The word "Lab" within our brand name is no coincidence, it reflects a part of who we are and how we work. This is a place driven by experimentation, exploration, and ideas.</p>
+            <p> 
+              The word "Lab" within our brand name is no coincidence, it
+              reflects a part of who we are and how we work. This is
+              a place driven by experimentation, exploration, and ideas.
+            </p>
           </div>
           <div className={S.imageWrapper}>
             <img src={tubesRackImg} />

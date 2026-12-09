@@ -12,7 +12,7 @@ export default function Nav() {
       name: "products",
       about: "It's all about the experience.",
     },
-    { path: ["/about"], name: "about", about: "Baked by humans." },
+    { path: ["/about"], name: "about", about: "Baked by human hands. AI is our little companion who whispers." },
   ];
 
   useEffect(() => {
