@@ -7,6 +7,7 @@ import SectionBox from "./SectionBox";
 import LatestNews from "../content-blocks/LatestNews";
 import EarlierNews from "./EarlierNews";
 import IntroBox from "./IntroBox";
+import FullRowTextSegment from "./FullRowTextSegment";
 
 export {
   Brand,
@@ -18,4 +19,5 @@ export {
   LatestNews,
   EarlierNews,
   IntroBox,
+  FullRowTextSegment,
 };
