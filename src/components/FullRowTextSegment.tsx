@@ -15,7 +15,7 @@ export default function fullRowTextSegment({text, title = ``, titleTopMargin = `
       }
 
       <div className={S.fullRowText}>
-        {text.map((paragraph: string) => <p>{paragraph}</p>)}
+        {text.map((paragraph: string, i) => <p key={i}>{paragraph}</p>)}
       </div>
     </>
     )

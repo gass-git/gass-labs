@@ -1,7 +1,8 @@
-import { BrowserRouter, useLocation } from "react-router";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router";
 import * as C from "./components";
 import "./App.css";
 import topBanner from "./assets/top-banner.png";
+import { News, Products, About } from "./sections";
 
 function AppContent() {
   const location = useLocation();
@@ -22,18 +23,28 @@ function AppContent() {
       </div>
       <div className="page-body">
         <div className="banner">
-          <div><img src={topBanner} /></div>
-          <div><C.SectionBox data={{ title: routeName, about: routeAbout }} /></div>
+          <div>
+            <img src={topBanner} />
+          </div>
+          <div>
+            <C.SectionBox data={{ title: routeName, about: routeAbout }} />
+          </div>
       </div>
 
 
       <div className="content-slot">
-        <C.Content />
+        <Routes>
+          <Route path="/" element={<News />} key={0} />
+          <Route path="/news" element={<News />} key={1} />
+          <Route path="/products" element={<Products />} key={2} />
+          <Route path="/about" element={<About />} key={3} />
+        </Routes>
       </div>
 
-      <div className="page-body-close">
-      </div>
-    </div><div className="footer-slot">
+      <div className="page-body-close" />
+    </div>
+    
+    <div className="footer-slot">
       <C.Footer />
     </div>
     </>
