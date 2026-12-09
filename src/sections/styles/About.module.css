@@ -3,18 +3,24 @@
   padding: 20px;
 }
 
-.fullRowParagraph{
+.wrapper > .title {
+  margin: 0 0 0 30px;
+  color: var(--title);
+  font-size: 1.5rem;
+}
+
+.fullRowSegment {
   padding: 0 30px 0 30px;
   color: var(--text);
 }
 
-.paragraphWithImg {
+.segmentWithImg {
   display: flex;
   padding: 0 20px 0 30px;
-  gap: 20px;
+  gap: 40px;
   color: var(--text);
 }
 
-.paragraphWithImg > div img{
+.segmentWithImg > div img {
   height: auto;
 }

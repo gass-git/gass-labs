@@ -15,10 +15,6 @@ We believe software should be carefully handcrafted, thoughtfully designed and c
 Money is not our primary driver. We just cant resist the temptation of crafting
 software.
 
----
-
-# image of a char with shield
-
 We also believe that good things need time. Just as an apple needs time to ripen before it can be enjoyed at its best, good software needs room to grow. We call this our creative shield: a conscious effort to protect our work from the constant pressure of the market, passing trends, competition, and the fear of being left behind. We don't want to rush simply because everyone else seems to be moving faster. We'd rather give ideas the time and attention they deserve.
 
 ---

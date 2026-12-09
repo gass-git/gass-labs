@@ -1,75 +1,94 @@
 import { IntroBox } from "../components";
 import S from "./styles/About.module.css";
-import machineImg from "../assets/machine_01.png"
-import vikingImg from "../assets/viking_boy.png"
+import machineImg from "../assets/machine_01.png";
+import vikingImg from "../assets/viking_boy.png";
 
 export default function About() {
-  return( 
+  return (
     <div className={S.wrapper}>
-      <div><IntroBox /></div>
-      <div className={S.fullRowParagraph} style={{marginTop: "30px"}}>
-        <p>
-          We believe software should be carefully handcrafted, thoughtfully 
-            designed and constructed by human programmers who understand what
-            they create. AI has its place in our workflow, but as a companion
-            rather than a replacement for human craftsmanship and understanding.
-        </p>
+      <div>
+        <IntroBox />
       </div>
-      <div className={S.paragraphWithImg}>
-        <div>
-          <img src={machineImg} style={{ width:"250px" }}/>
-        </div>
-        <div>
-          <p>
-            We want full ownership of our codebases, which means having control
-            over how they are built and making decisions that make sense to us,
-            not simply catering to machines. Understanding our software is
-            fundamental. We have little interest in black boxes or blindly trusting
-            things we cannot explain.
-          </p>
-          <p>
-            Money is not our primary driver. We just cant resist the temptation of
-            crafting software.
-          </p>
-        </div>
+
+      <div className={S.title} style={{ marginTop: "30px" }}>
+        Craftmanship and Drive
       </div>
-      <div className={S.fullRowParagraph}>
+      <div className={S.fullRowSegment}>
         <p>
-          Good things need time. Just as an apple needs time to ripen before
-          it can be enjoyed at its best, good software needs room to grow.
-          We call this our creative shield: a conscious effort to protect 
-          our work from the constant pressure of the market, passing trends, 
-          competition, and the fear of being left behind. We don't want
-          to rush simply because everyone else seems to be moving faster.
-          We'd rather give ideas the time and attention they deserve.
+          We believe software should be carefully handcrafted, thoughtfully
+          designed and constructed by human programmers who understand what they
+          create. AI has its place in our workflow, but as a companion rather
+          than a replacement for human craftsmanship and understanding.
         </p>
       </div>
 
-      <div className={S.paragraphWithImg}>
+      <div className={S.segmentWithImg}>
         <div>
-          <p>
-            Confined to a particular kind of software, it makes us sad. If we have an 
-            idea we really desire to pursue such as a games, a web applications, 
-            a library, a tools, or something entirely different, we say yes.
-          </p>
-          <p>
-            Above all, work should be fun and something we wake up happy about: why
-            shouldn't work be fun ? it should, it is what we will do most in our lifes.
-            we just need the right environment and beliefs so that we can do just that.
-          </p>
+          <img src={machineImg} style={{ width: "250px" }} />
         </div>
         <div>
-          <img src={vikingImg} style={{ width:"120px" }}/>
+          <p>
+            Full ownership of our codebases is a priority, which means having
+            control over how they are built and making decisions that make sense
+            to us, not simply catering to machines. Understanding our software
+            is fundamental. We have little interest in black boxes or blindly
+            trusting things we cannot explain.
+          </p>
+          <p>
+            Money is not our primary driver. We just cant resist the temptation
+            of crafting software.
+          </p>
         </div>
       </div>
 
-      <div className={S.fullRowParagraph}>
+      <div className={S.title} style={{ marginTop: "20px" }}>
+        Creative Shield
+      </div>
+
+      <div className={S.segmentWithImg}>
+        <div>
+          <p>
+            Good things need time. Just as an apple needs time to ripen before
+            it can be enjoyed at its best, good software needs room to grow. We
+            call this our creative shield: a conscious effort to protect our
+            work from the constant pressure of the market, passing trends,
+            competition, and the fear of being left behind. We don't want to
+            rush simply because everyone else seems to be moving faster. We'd
+            rather give ideas the time and attention they deserve.
+          </p>
+        </div>
+        <div>
+          <img src={vikingImg} style={{ width: "150px" }} />
+        </div>
+      </div>
+
+      <div className={S.title} style={{ marginTop: "20px" }}>
+        No Boundiries
+      </div>
+
+      <div className={S.fullRowSegment}>
+        <div>
+          <p>
+            Confined to a particular kind of software, it makes us sad. If we
+            have an idea we really desire to pursue such as a games, a web
+            applications, a library, a tools, or something entirely different,
+            we say yes.
+          </p>
+          <p>
+            Above all, work should be fun and something we wake up happy about:
+            why shouldn't work be fun ? it should, it is what we will do most in
+            our lifes. we just need the right environment and beliefs so that we
+            can do just that.
+          </p>
+        </div>
+      </div>
+
+      <div className={S.fullRowSegment}>
         <p>
-            With some softwares such as games our intent is to provide a unique 
-            experience. It is all about the experience at the end of the day.
-          </p>
+          With some softwares such as games our intent is to provide a unique
+          experience. It is all about the experience at the end of the day.
+        </p>
       </div>
-
     </div>
   );
 }
