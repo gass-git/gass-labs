@@ -1,5 +1,6 @@
 :root {
-  --text: #dbdee3;
+  --title: rgb(219,222,227);
+  --text: rgba(219, 222, 227, 0.6);
   --text-h: #07f540;
   --link: rgba(219, 222, 227, 0.6);
   --subtitle: rgba(255, 255, 255, 0.6);

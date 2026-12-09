@@ -4,7 +4,7 @@
 
 # as an image.
 
-We are an independent software dev hub based in Hungary. "Lab" in our name is no coincidence, it reflects a deeper part of who we are and how we work. This is a place driven by experimentation, exploration, curiosity, and ideas.
+We build software and are currently based in Hungary. The word "Lab" within our brand name is no coincidence, it reflects a part of who we are and how we work. This is a place driven by experimentation, exploration, curiosity, and ideas.
 
 ---
 

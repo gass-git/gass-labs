@@ -25,7 +25,7 @@
   font-family: "Oxanium", sans-serif;
   font-weight: 500;
   color: #dbdee3;
-  font-size: 1.8rem;
+  font-size: 1.5rem;
 }
 
 .subtitle {
@@ -49,7 +49,7 @@
 }
 
 .textWrapper {
-  color: #dbdee3;
+  color: var(--text);
   flex: 1;
   margin-left: 50px;
 }

@@ -6,6 +6,7 @@ import NavDrawer from "./NavDrawer";
 import SectionBox from "./SectionBox";
 import LatestNews from "../content-blocks/LatestNews";
 import EarlierNews from "./EarlierNews";
+import IntroBox from "./IntroBox";
 
 export {
   Brand,
@@ -16,4 +17,5 @@ export {
   SectionBox,
   LatestNews,
   EarlierNews,
+  IntroBox,
 };
