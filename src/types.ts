@@ -5,7 +5,8 @@ export interface MediaItem {
 }
 
 export interface Products extends MediaItem {
-  link: string;
+  repoLink: string;
+  demoLink: string;
 }
 
 export interface News extends MediaItem {

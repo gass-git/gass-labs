@@ -13,6 +13,8 @@ export default function Products() {
             fragment={product.content}
             image={product.imgSrc}
             imageSide="right"
+            repoLink={product.repoLink}
+            demoLink={product.demoLink}
           />
         );
       })}
