@@ -38,7 +38,7 @@ export default function About() {
         </div>
       </div>
 
-      <div className={S.title} style={{ marginTop: "20px" }}>
+      <div className={S.fragmentTitle} style={{ marginTop: "20px" }}>
         Creative Shield
       </div>
 

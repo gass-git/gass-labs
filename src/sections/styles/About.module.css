@@ -1,9 +1,4 @@
-.wrapper {
-  margin: 20px 0px 100px 0px;
-  padding: 20px;
-}
-
-.wrapper > .title {
+.fragmentTitle {
   margin: 0 0 0 30px;
   color: var(--title);
   font-size: 1.5rem;

@@ -1,4 +1,3 @@
-import S from "./styles/Products.module.css";
 import ProductCard from "../content-blocks/ProductCard";
 import { getProducts } from "../content";
 
@@ -6,7 +5,7 @@ export default function Products() {
   const products = getProducts();
 
   return (
-    <div className={S.wrapper}>
+    <div>
       {products.map((product) => {
         return (
           <ProductCard
