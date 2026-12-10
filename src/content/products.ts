@@ -1,17 +1,32 @@
-import jufofuCover from "../assets/jufofu.png";
+import levelUpUi from "../assets/level-up-ui.png";
+import remark from "../assets/remark.png";
+import npm from "../assets/npm.png";
+import blazedPastUs from "../assets/blazed-past-us.png";
 import type { Products } from "../types";
 
 export default function getProducts(): Products[] {
   return [
     {
-      title: "Jufofu - Block Puzzle Rush",
-      imgSrc: jufofuCover,
+      title: "Remark Plugin",
+      imgSrc: remark,
       content: `
-        Correct and fast paced. No pay-to-win. A rush of puzzles full
-        of strategy, combos and chaos! Trigger chain reactions by 
-        building clean lines, good plays, and watch satisfying number
-        effects explode across the board. It's more than a match game
-          - it's a test of foresight and creativity.`,
+        Flexible Remark plugin that inlines and optimizes SVGs with
+        SVGO, featuring customizable path resolution and wrappers.`,
+      link: "",
+    },
+    {
+      title: "Blazed Past Us",
+      imgSrc: blazedPastUs,
+      content: `
+        Developer centric static blog kit. Write in Markdown from your IDE,
+        share code and SVGs effortlessly, and ship server-rendered HTML for
+        blazing⚡load times.`,
+      link: "",
+    },
+    {
+      title: "Level Up UI - React SPA",
+      imgSrc: levelUpUi,
+      content: `React single page application, inspired by RPG Maker design.`,
       link: "",
     },
   ];

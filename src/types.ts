@@ -1,7 +1,7 @@
 export interface MediaItem {
   title: string;
   imgSrc: string;
-  content: Array<string>;
+  content: string;
 }
 
 export interface Products extends MediaItem {

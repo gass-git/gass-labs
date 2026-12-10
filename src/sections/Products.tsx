@@ -1,18 +1,22 @@
 import S from "./styles/Products.module.css";
-import MediaLeft from "../content-blocks/MediaLeft";
-import {getProducts} from "../content";
-
+import ProductCard from "../content-blocks/ProductCard";
+import { getProducts } from "../content";
 
 export default function Products() {
-  const products = getProducts()  
+  const products = getProducts();
 
   return (
     <div className={S.wrapper}>
-      <MediaLeft
-        image={products[0].imgSrc}
-        title={products[0].title}
-        fragment={products[0].content}
-      />
+      {products.map((product) => {
+        return (
+          <ProductCard
+            title={product.title}
+            fragment={product.content}
+            image={product.imgSrc}
+            imageSide="right"
+          />
+        );
+      })}
     </div>
   );
 }
