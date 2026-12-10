@@ -1,5 +1,5 @@
 import { getNews } from "../content";
-import LatestNews from "../content-blocks/LatestNews";
+import LatestNews from "../components/LatestNews";
 import { EarlierNews } from "../components";
 
 export default function News() {

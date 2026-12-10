@@ -1,4 +1,4 @@
-import ProductCard from "../content-blocks/ProductCard";
+import ProductCard from "../components/ProductCard";
 import { getProducts } from "../content";
 
 export default function Products() {

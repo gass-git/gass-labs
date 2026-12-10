@@ -1,6 +1,5 @@
 import levelUpUi from "../assets/level-up-ui.png";
 import remark from "../assets/remark.png";
-import npm from "../assets/npm.png";
 import blazedPastUs from "../assets/blazed-past-us.png";
 import type { Products } from "../types";
 
