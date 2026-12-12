@@ -10,14 +10,14 @@ export default function Nav() {
     { pathname: ["/about"], name: "about" },
   ];
 
+  const selected = (pathname: string) => pathname.includes(location.pathname);
+
   return (
     <div className={S.container}>
       {routes.map((el) => (
         <div
           onClick={() => navigate(el.pathname[0])}
-          className={
-            el.pathname.includes(location.pathname) ? S.selected : ""
-          }
+          className={selected(el.pathname[0]) ? S.selected : S.hoverEffect}
           key={el.pathname[0]}
         >
           {el.name}

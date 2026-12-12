@@ -1,6 +1,6 @@
 :root {
-  --title: rgb(219,222,227);
-  --text: rgba(219, 222, 227, 0.6);
+  --title: rgb(219, 222, 227);
+  --text: rgba(219, 222, 227, 0.7);
   --text-h: #07f540;
   --link: rgba(219, 222, 227, 0.6);
   --subtitle: rgba(255, 255, 255, 0.6);
@@ -10,7 +10,6 @@
 
   /* main container */
   --main-container-bg: #1a1f25;
-  --border-01: 1px solid rgb(255, 255, 255, 0.15);
 
   /* font families */
   --brand: "Oxanium", sans-serif;
@@ -20,6 +19,8 @@
 
   /* borders */
   --border-radius: 15px;
+  --border-01: 1px solid rgba(255, 255, 255, 0.15);
+  --border-02: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 #root {

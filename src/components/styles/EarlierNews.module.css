@@ -15,7 +15,7 @@
 }
 
 .title {
-  color: var(--text);
+  color: var(--title);
   font-family: var(--heading);
   font-size: 1.4rem;
 }

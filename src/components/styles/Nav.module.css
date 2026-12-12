@@ -16,10 +16,12 @@
   width: 100px;
 }
 
-.container > div:hover {
+.container .hoverEffect:hover {
   cursor: pointer;
+  color: rgba(7, 245, 64, 0.65);
 }
 
 .selected {
+  cursor: pointer;
   color: var(--text-h);
 }
