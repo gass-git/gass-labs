@@ -8,7 +8,7 @@ export default function SectionBox() {
     "/news": { name: "news", about: "On the burner." },
     "/products": { name: "products", about: "It's all about the experience." },
     "/about": {
-      name: "products",
+      name: "about",
       about: "Baked by human hands. AI is our little companion who whispers.",
     },
   };
