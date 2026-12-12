@@ -14,8 +14,11 @@
   /* font families */
   --brand: "Oxanium", sans-serif;
   --nav: "Oxanium", sans-serif;
-  --heading: "Oxanium", sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
   --paragraph: system-ui, "Segoe UI", Roboto, sans-serif;
+
+  /* font sizes */
+  --title-size: 1.5rem;
 
   /* borders */
   --border-radius: 15px;
@@ -36,9 +39,9 @@
 
 h1 {
   font-family: var(--heading);
-  font-weight: 500;
-  font-size: 25px;
-  color: var(--text);
+  font-weight: 400;
+  font-size: var(--title-size);
+  color: var(--title);
 }
 
 p {

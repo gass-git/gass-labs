@@ -17,7 +17,7 @@ export default function LatestNews({ data }: { data: News }) {
   return (
     <div className={S.itemContainer} onClick={() => setShowAll(!showAll)}>
       <div>
-        <div className={S.title}>{title}</div>
+        <h1>{title}</h1>
         <div className={S.subtitle}>{date}</div>
       </div>
 

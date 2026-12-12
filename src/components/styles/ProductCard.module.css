@@ -30,11 +30,6 @@
   color: var(--text);
 }
 
-.summary > h1 {
-  color: var(--title);
-  font-size: 1.3rem;
-}
-
 .summary > p {
   min-height: 70px;
 }

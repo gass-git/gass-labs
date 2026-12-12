@@ -1,31 +1,25 @@
-
-.card{
+.card {
   padding: 30px;
   border: var(--border-01);
   border-radius: var(--border-radius);
   background-color: var(--light-black);
 }
 
-.title{
-  color:var(--title);
-  font-size: 1.5rem;
-}
-
-.introBody{
-  display:flex;
+.introBody {
+  display: flex;
   gap: 30px;
 }
 
-.textWrapper{
-  flex:1;
+.textWrapper {
+  flex: 1;
   color: var(--text);
 }
 
-.imageWrapper{
+.imageWrapper {
   max-width: 150px;
 }
 
-.imageWrapper > img{
+.imageWrapper > img {
   width: 100%;
   height: auto;
 }
