@@ -4,9 +4,17 @@ export interface MediaItem {
   content: string;
 }
 
-export interface Products extends MediaItem {
+export interface Product {
+  title: string;
+  fragment: any;
+  imgSrc: string;
+  underDevelopment: boolean;
   repoLink: string;
   demoLink: string;
+}
+
+export interface ProductCard extends Product {
+  imageSide: string;
 }
 
 export interface News extends MediaItem {

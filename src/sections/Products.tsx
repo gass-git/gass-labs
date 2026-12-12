@@ -6,15 +6,26 @@ export default function Products() {
 
   return (
     <div>
-      {products.map((product) => {
+      {products.map((product, i) => {
+        const {
+          title,
+          fragment,
+          imgSrc,
+          underDevelopment,
+          repoLink,
+          demoLink,
+        } = product;
+
         return (
           <ProductCard
-            title={product.title}
-            fragment={product.content}
-            image={product.imgSrc}
+            title={title}
+            fragment={fragment}
+            imgSrc={imgSrc}
             imageSide="right"
-            repoLink={product.repoLink}
-            demoLink={product.demoLink}
+            underDevelopment={underDevelopment}
+            repoLink={repoLink}
+            demoLink={demoLink}
+            key={i}
           />
         );
       })}

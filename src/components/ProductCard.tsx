@@ -1,63 +1,64 @@
 import S from "./styles/ProductCard.module.css";
-
-type ProductCardProps = {
-  title: string;
-  fragment: any;
-  image: string;
-  imageSide: string;
-  repoLink: string;
-  demoLink: string;
-};
+import type { ProductCard } from "../types";
 
 export default function ProductCard({
   title,
   fragment,
-  image,
+  imgSrc,
   imageSide,
+  underDevelopment,
   repoLink,
-  demoLink
-}: ProductCardProps) {
-
-  function getSummaryJSX(){
+  demoLink,
+}: ProductCard) {
+  function GetSummaryJSX() {
     return (
       <div className={S.summary}>
         <h1>{title}</h1>
+
         <p>{fragment}</p>
-        
+
         <div className={S.linksContainer}>
-          {repoLink && 
+          {repoLink && (
             <div className={S.linkWrapper}>
-              <a href={repoLink} target="_blank">repo</a>
+              <a href={repoLink} target="_blank">
+                repo
+              </a>
             </div>
-          }
-          
-          {demoLink &&
+          )}
+
+          {demoLink && (
             <div className={S.linkWrapper}>
-              <a href={demoLink} target="_blank">live demo</a>
+              <a href={demoLink} target="_blank">
+                live demo
+              </a>
             </div>
-          }
+          )}
+
+          {underDevelopment && (
+            <span className={S.tag}>🧪 under development</span>
+          )}
         </div>
-        </div>
-    )
+      </div>
+    );
   }
-  
+
   if (imageSide == "left") {
     return (
       <div className={S.card}>
         <div className={S.imageWrapper}>
-          <img className={S.image} src={image} />
+          <img className={S.image} src={imgSrc} />
         </div>
 
-        {getSummaryJSX()}
+        <GetSummaryJSX />
       </div>
     );
   } else {
     return (
       <div className={S.card}>
-        {getSummaryJSX()}
+        <GetSummaryJSX />
 
         <div className={S.imageWrapper}>
-          <img className={S.image} src={image} />
+          <img className={S.image} src={imgSrc} />
         </div>
       </div>
     );
