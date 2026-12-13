@@ -3,30 +3,32 @@ import * as C from "./components";
 import S from "./App.module.css";
 import topBanner from "./assets/top-banner.png";
 import { News, Products, About } from "./sections";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faYoutube, faTiktok } from "@fortawesome/free-brands-svg-icons";
 
 export default function App() {
-  return ( 
+  return (
     <BrowserRouter basename="">
-        <div className={S.topBar}>
-          <div>
-            <C.Brand />
-          </div>
-          <div>
-            <C.Nav />
-          </div>
+      <div className={S.topBar}>
+        <div>
+          <C.Brand />
         </div>
+        <div>
+          <C.Nav />
+        </div>
+      </div>
 
-        <div className={S.NavDrawer}>
-          <C.NavDrawer />
-        </div>
-        <div className={S.pageBody}>
-          <div className={S.banner}>
-            <div>
-              <img src={topBanner} />
-            </div>
-            <div>
-              <C.SectionBox />
-            </div>
+      <div className={S.NavDrawer}>
+        <C.NavDrawer />
+      </div>
+      <div className={S.pageBody}>
+        <div className={S.banner}>
+          <div>
+            <img src={topBanner} />
+          </div>
+          <div>
+            <C.SectionBox />
+          </div>
         </div>
 
         <div className={S.contentSlot}>
@@ -38,12 +40,31 @@ export default function App() {
           </Routes>
         </div>
 
-        <div className={S.pageBodyClose} />
+        <div className={S.pageBodyClose}>
+          <FontAwesomeIcon
+            icon={faYoutube}
+            style={{
+              fontSize: "3rem",
+              marginTop: "2px",
+              color: "rgba(255,255,255,0.3)",
+            }}
+            className="fa-icon"
+          />
+          <FontAwesomeIcon
+            icon={faTiktok}
+            style={{
+              fontSize: "2.8rem",
+              marginTop: "2px",
+              color: "rgba(255,255,255,0.3)",
+            }}
+            className="fa-icon"
+          />
+        </div>
       </div>
-      
+
       <div className={S.footerSlot}>
         <C.Footer />
       </div>
     </BrowserRouter>
-  )
+  );
 }
