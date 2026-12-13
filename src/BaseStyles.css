@@ -38,10 +38,11 @@
 }
 
 h1 {
-  font-family: var(--heading);
+  font-family: var(--nav);
   font-weight: 400;
   font-size: var(--title-size);
   color: var(--title);
+  margin: 0;
 }
 
 p {

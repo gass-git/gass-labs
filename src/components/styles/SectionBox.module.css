@@ -12,18 +12,17 @@
 }
 
 .title {
-  border-bottom: 1px solid rgba(44, 255, 86, 0.3);
   padding: 0 0 5px 0;
   text-transform: capitalize;
-  color: var(--text-h);
+  color: rgb(255, 255, 255, 0.65);
   font-family: var(--nav);
-  font-size: 2.3rem;
+  font-size: 1.8rem;
   font-weight: 600;
 }
 
 .about {
-  margin: 10px 0 0 0;
-  color: rgba(255, 255, 255, 0.75);
-  font-family: var(--paragraph);
-  font-size: 1.1rem;
+  margin: 0 0 0 0;
+  color: rgba(255, 255, 255, 0.4);
+  font-family: var(--nav);
+  font-size: 1rem;
 }
