@@ -1,3 +1,26 @@
+.headerFlexbox {
+  display: flex;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 40px 10px 0 10px;
+  padding-bottom: 10px;
+}
+
+.headerFlexbox > div {
+  padding: 0 0 0 20px;
+  flex: 1;
+  font-size: 1.8rem;
+  color: var(--title);
+  text-transform: capitalize;
+  flex-wrap: wrap;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.headerFlexbox > img {
+  padding: 0 30px 0 0;
+}
+
 .gridWrapper {
   margin: 50px 0 0 0;
   display: grid;
