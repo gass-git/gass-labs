@@ -3,8 +3,7 @@ import * as C from "./components";
 import S from "./App.module.css";
 import topBanner from "./assets/top-banner.png";
 import { News, Products, About } from "./sections";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faYoutube, faTiktok } from "@fortawesome/free-brands-svg-icons";
+import { Footer } from "./components";
 
 export default function App() {
   return (
@@ -21,6 +20,7 @@ export default function App() {
       <div className={S.NavDrawer}>
         <C.NavDrawer />
       </div>
+
       <div className={S.pageBody}>
         <div className={S.banner}>
           <div>
@@ -40,30 +40,9 @@ export default function App() {
           </Routes>
         </div>
 
-        <div className={S.pageBodyClose}>
-          <FontAwesomeIcon
-            icon={faYoutube}
-            style={{
-              fontSize: "3rem",
-              marginTop: "2px",
-              color: "rgba(255,255,255,0.3)",
-            }}
-            className="fa-icon"
-          />
-          <FontAwesomeIcon
-            icon={faTiktok}
-            style={{
-              fontSize: "2.8rem",
-              marginTop: "2px",
-              color: "rgba(255,255,255,0.3)",
-            }}
-            className="fa-icon"
-          />
+        <div className={S.footerSlot}>
+          <Footer />
         </div>
-      </div>
-
-      <div className={S.footerSlot}>
-        <C.Footer />
       </div>
     </BrowserRouter>
   );

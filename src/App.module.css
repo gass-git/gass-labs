@@ -9,6 +9,7 @@
 
 .pageBody {
   background: var(--main-container-bg);
+  margin: 0 0 100px 0;
   border: var(--border-01);
   border-radius: 10px;
   overflow: hidden;
@@ -37,12 +38,8 @@
   min-height: 600px;
 }
 
-.pageBodyClose {
-  height: 70px;
+.footerSlot {
+  height: auto;
   background-color: var(--light-black);
   border-top: var(--border-01);
-}
-
-.footerSlot {
-  height: 120px;
 }
