@@ -5,7 +5,7 @@
 }
 
 .logo {
-  height: 115px;
+  height: 80px;
 }
 
 .left-container {
@@ -22,7 +22,7 @@
   color: rgba(255, 255, 255, 0.7);
   font-family: var(--brand);
   font-weight: 500;
-  font-size: 1.8rem;
-  margin-left: 15px;
-  padding-bottom: 7px;
+  font-size: 2rem;
+  margin-left: 10px;
+  padding-bottom: 4px;
 }
