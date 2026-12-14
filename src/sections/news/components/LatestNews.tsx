@@ -1,5 +1,5 @@
 import S from "./styles/LatestNews.module.css";
-import type { News } from "../types";
+import type { News } from "../../../types";
 import { useState } from "react";
 
 export default function LatestNews({ data }: { data: News }) {

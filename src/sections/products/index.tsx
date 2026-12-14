@@ -1,5 +1,5 @@
-import ProductCard from "../components/ProductCard";
-import { getProducts } from "../content";
+import ProductCard from "./components/ProductCard";
+import getProducts from "./data";
 
 export default function Products() {
   const products = getProducts();

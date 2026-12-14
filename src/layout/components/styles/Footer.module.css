@@ -27,10 +27,10 @@
   font-size: 1.6rem;
   padding: 12px 10px 12px 10px;
   border-radius: 12px;
-  border: 1px solid transparent;
 }
 
 .icon:hover {
-  border: var(--border-02);
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 5px;
   cursor: pointer;
 }

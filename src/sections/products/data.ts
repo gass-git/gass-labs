@@ -1,7 +1,7 @@
-import levelUpUi from "../assets/level-up-ui.png";
-import remark from "../assets/remark.png";
-import blazedPastUs from "../assets/blazed-past-us.png";
-import type { Product } from "../types";
+import levelUpUi from "../../assets/level-up-ui.png";
+import remark from "../../assets/remark.png";
+import blazedPastUs from "../../assets/blazed-past-us.png";
+import type { Product } from "../../types";
 
 export default function getProducts(): Product[] {
   return [

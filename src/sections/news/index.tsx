@@ -1,6 +1,6 @@
-import { getNews } from "../content";
-import LatestNews from "../components/LatestNews";
-import { EarlierNews } from "../components";
+import getNews from "./data";
+import EarlierNews from "./components/EarlierNews";
+import LatestNews from "./components/LatestNews";
 
 export default function News() {
   const newsData = getNews();

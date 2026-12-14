@@ -1,5 +1,5 @@
-import Products from "./Products";
-import News from "./News";
-import About from "./About";
+import Products from "./products";
+import News from "./news";
+import About from "./about";
 
 export { Products, News, About };

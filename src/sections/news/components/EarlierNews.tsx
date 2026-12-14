@@ -1,5 +1,5 @@
 import S from "./styles/EarlierNews.module.css";
-import type { News } from "../types";
+import type { News } from "../../../types";
 
 export default function earlierNews({ data }: { data: News[] }) {
   return (

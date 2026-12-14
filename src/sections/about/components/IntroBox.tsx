@@ -1,4 +1,4 @@
-import tubesRackImg from "../assets/tubes_rack.png";
+import tubesRackImg from "../../../assets/tubes_rack.png";
 import S from "./styles/IntroBox.module.css";
 
 export default function introBox() {

@@ -1,24 +1,23 @@
 import { BrowserRouter, Route, Routes } from "react-router";
-import * as C from "./components";
 import S from "./App.module.css";
 import topBanner from "./assets/top-banner.png";
+import { Brand, Footer, Nav, NavDrawer, SectionBox } from "./layout/components";
 import { News, Products, About } from "./sections";
-import { Footer } from "./components";
 
 export default function App() {
   return (
     <BrowserRouter basename="">
       <div className={S.topBar}>
         <div>
-          <C.Brand />
+          <Brand />
         </div>
         <div>
-          <C.Nav />
+          <Nav />
         </div>
       </div>
 
       <div className={S.NavDrawer}>
-        <C.NavDrawer />
+        <NavDrawer />
       </div>
 
       <div className={S.pageBody}>
@@ -27,7 +26,7 @@ export default function App() {
             <img src={topBanner} />
           </div>
           <div>
-            <C.SectionBox />
+            <SectionBox />
           </div>
         </div>
 

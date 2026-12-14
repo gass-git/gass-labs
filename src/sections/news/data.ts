@@ -1,5 +1,5 @@
-import sample from "../assets/news-img-sample.png";
-import type { News } from "../types";
+import sample from "../../assets/news-img-sample.png";
+import type { News } from "../../types";
 
 export default function getNews(): News[] {
   return [

@@ -3,11 +3,11 @@
   --text-h: rgb(95, 199, 98);
   --link: rgba(219, 222, 227, 0.6);
   --subtitle: rgba(255, 255, 255, 0.6);
-  --bg: #151b23;
+  --bg: #1b222c;
   --light-black: #1d1d1d;
   --half-opacity-light-black: rgba(29, 29, 29, 0.5);
 
-  --main-container-bg: #151b23;
+  --main-container-bg: rgba(255, 255, 255, 0.01);
   --card-bg: transparent;
   --card-bg-hover: #212830;
 
