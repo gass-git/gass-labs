@@ -8,6 +8,10 @@
   height: 80px;
 }
 
+.container:hover .right-container {
+  color: rgba(255, 255, 255, 0.8);
+}
+
 .left-container {
   display: flex;
   flex-direction: column;
