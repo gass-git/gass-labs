@@ -5,15 +5,13 @@ export default function earlierNews({ data }: { data: News[] }) {
   return (
     <>
       <h1>earlier</h1>
-      <div className={S.wrapper}>
+      <div className={S.card}>
         <div className={S.grid}>
           {data.map((news, i) => (
             <div key={i}>
-              <div className={S.title}>{news.title}</div>
+              <h2>{news.title}</h2>
               <div className={S.subtitle}>{news.date}</div>
-              <div className={S.content}>
-                <p>{news.content[0]}</p>
-              </div>
+              <p>{news.content[0]}</p>
             </div>
           ))}
         </div>

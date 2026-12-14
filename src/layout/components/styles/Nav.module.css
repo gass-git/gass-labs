@@ -6,15 +6,19 @@
 }
 
 .container > div {
+  font-family: var(--nav-font-family);
   margin-bottom: 10px;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: var(--nav);
   text-transform: uppercase;
   font-weight: 500;
   font-size: 0.96rem;
   width: 100px;
+}
+
+.container .hoverEffect {
+  color: var(--nav-font-color);
 }
 
 .container .hoverEffect:hover {

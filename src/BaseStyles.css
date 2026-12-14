@@ -1,5 +1,4 @@
 :root {
-  --text: rgba(219, 222, 227, 0.7);
   --text-h: rgb(95, 199, 98);
   --link: rgba(219, 222, 227, 0.6);
   --subtitle: rgba(255, 255, 255, 0.6);
@@ -10,12 +9,16 @@
 
   /* font families */
   --brand: "Oxanium", sans-serif;
-  --nav: "Oxanium", sans-serif;
+
   --heading: "Oxanium", sans-serif;
   --paragraph: "Mona Sans", sans-serif;
 
   --title-size: 1rem;
   --title: rgb(255, 255, 255, 0.75);
+
+  /* nav */
+  --nav-font-family: "Oxanium", sans-serif;
+  --nav-font-color: rgba(255, 255, 255, 0.5);
 
   /* site body border styles */
   --body-border: 1px solid rgba(255, 255, 255, 0.15);
