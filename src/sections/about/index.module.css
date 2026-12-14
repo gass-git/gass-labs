@@ -1,12 +1,14 @@
+.bodyTextWrapper {
+  padding: 30px;
+}
+
 .fragmentTitle {
-  margin: 0 0 0 30px;
   color: var(--title);
   font-size: 1.5rem;
 }
 
 .segmentWithImg {
   display: flex;
-  padding: 0 20px 0 30px;
   gap: 40px;
   color: var(--text);
 }

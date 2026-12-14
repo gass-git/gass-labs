@@ -5,7 +5,7 @@ export default function introBox() {
   return (
     <div className={S.card}>
       <div>
-        <h1>A Software Laboratory</h1>
+        <h2>A Software Laboratory</h2>
       </div>
 
       <div className={S.introBody}>
