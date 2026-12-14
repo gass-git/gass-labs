@@ -24,7 +24,7 @@
   color: white;
   overflow: hidden;
   height: 300px;
-  background-color: var(--light-black);
+  background-color: rgba(255, 255, 255, 0);
   border-bottom: var(--border-01);
 }
 
@@ -40,6 +40,5 @@
 
 .footerSlot {
   height: auto;
-  background-color: var(--light-black);
   border-top: var(--border-01);
 }

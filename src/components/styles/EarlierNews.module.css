@@ -1,41 +1,53 @@
 .headerFlexbox {
   display: flex;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  margin: 40px 10px 0 10px;
+  margin: 40px 10px 0 0px;
   padding-bottom: 10px;
-}
-
-.headerFlexbox > div {
-  padding: 0 0 0 20px;
-  flex: 1;
-  font-size: 1.8rem;
-  color: var(--title);
-  text-transform: capitalize;
-  flex-wrap: wrap;
-  display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: flex-end;
 }
 
-.headerFlexbox > img {
-  padding: 0 30px 0 0;
-  opacity: 0.8;
+.headerFlexbox > div {
+  margin: auto 0px 0 0px;
+  padding: 5px 0 0 20px;
+  flex: 1;
+  color: rgb(255, 255, 255, 0.65);
+  text-transform: uppercase;
+  flex-wrap: wrap;
+  height: 30px;
+  display: flex;
+  font-family: var(--heading);
+  font-size: 1.4rem;
+  font-weight: 600;
 }
 
-.gridWrapper {
-  margin: 50px 0 0 0;
+.headerFlexbox > img {
+  margin: 0 10px -30px 0;
+  transform: scale(0.9);
+}
+
+.wrapper {
+  border: var(--border-01);
+  border-radius: 5px;
+}
+
+.grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  row-gap: 30px;
-  column-gap: 30px;
 }
 
-.gridWrapper > div {
-  padding: 30px;
-  border: var(--border-01);
-  border-radius: var(--border-radius);
+.grid > div {
+  padding: 20px;
   height: 300px;
-  background-color: var(--light-black);
+  background-color: var(--card-bg);
+  cursor: pointer;
+}
+
+.grid > div:first-child {
+  border-right: var(--border-01);
+}
+
+.grid > div:hover {
+  background-color: rgba(255, 255, 255, 0.05);
 }
 
 .title {
@@ -55,4 +67,15 @@
   color: var(--text);
   font-family: var(--paragraph);
   font-size: 1rem;
+}
+
+.wrapper .imgBox {
+  display: flex;
+  flex-direction: row;
+  padding: 0 20px 0 0;
+}
+
+.wrapper .imgBox img {
+  margin-left: auto;
+  transform: scale(0.8);
 }

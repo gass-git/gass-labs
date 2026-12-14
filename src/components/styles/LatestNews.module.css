@@ -1,51 +1,85 @@
-.itemContainer {
+.headerFlexbox {
+  display: flex;
+  margin: 40px 10px 0 0px;
+  padding-bottom: 10px;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.headerFlexbox > div {
+  margin: auto 0px 0 0px;
+  padding: 5px 0 0 20px;
   flex: 1;
-  padding: 20px 20px 0px 30px;
-  border-radius: var(--border-radius);
+  color: rgb(255, 255, 255, 0.65);
+  text-transform: uppercase;
+  flex-wrap: wrap;
+  height: 30px;
+  display: flex;
+  font-family: var(--heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.card {
+  flex: 1;
+  padding: 30px 20px 20px 30px;
   border: var(--border-01);
-  background-color: var(--light-black);
+  background-color: var(--card-bg);
+  border-radius: 5px;
 }
 
-.itemContainer:hover {
-  background-color: var(--half-opacity-light-black);
+.card:hover {
   cursor: pointer;
-  border: var(--border-02);
+  background-color: rgba(255, 255, 255, 0.05);
 }
 
-.itemContainer .readMoreLabel {
+.card .readMoreLabel {
   margin: -10px 0 10px 0;
   opacity: 0;
   color: var(--text-h);
 }
 
-.itemContainer:hover .readMoreLabel {
+.card:hover .readMoreLabel {
   opacity: 1;
   transition: opacity 0.3s ease;
 }
 
-.subtitle {
-  padding: 0;
-  font-size: 0.9rem;
-  color: var(--subtitle);
-  text-transform: uppercase;
+.date {
+  color: rgb(255, 255, 255, 0.6);
+  font-style: italic;
 }
 
 .newsBody {
-  margin: 0px 0 0 0;
+  margin: 15px 0 0 10px;
 }
 
 .col {
   display: flex;
+  gap: 25px;
+}
+
+.title {
+  color: var(--title);
+  font-family: var(--heading);
+  font-size: 1.4rem;
 }
 
 .imageWrapper {
-  margin-left: 10px;
-  height: 140px;
-  width: 128px;
+  margin: 0 0 0 0px;
+  overflow: hidden;
+  width: 120px;
+  max-height: 100px;
+  height: auto;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  object-fit: cover;
 }
 
 .textWrapper {
   color: var(--text);
   flex: 1;
-  margin-left: 50px;
 }

@@ -4,12 +4,18 @@ import S from "./styles/SectionBox.module.css";
 export default function SectionBox() {
   const location = useLocation();
   const data: Record<string, { name: string; about: string }> = {
-    "/": { name: "news", about: "On the burner." },
-    "/news": { name: "news", about: "On the burner." },
-    "/products": { name: "products", about: "It's all about the experience." },
+    "/": { name: "On the burner", about: "Stay up to date with the latest " },
+    "/news": {
+      name: "On the burner",
+      about: "Stay up to date with the latest ",
+    },
+    "/products": {
+      name: "our software",
+      about: "It's all about the experience",
+    },
     "/about": {
-      name: "about",
-      about: "Baked by human hands. AI is our little companion who whispers.",
+      name: "by human hands",
+      about: "AI is our little companion who whispers",
     },
   };
 

@@ -4,7 +4,7 @@ import type { News } from "../types";
 export default function getNews(): News[] {
   return [
     {
-      title: "The Site Is Now Live!",
+      title: "The site is now live !",
       date: "05 December 2026",
       imgSrc: sample,
       content: [

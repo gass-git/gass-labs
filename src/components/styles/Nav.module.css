@@ -11,14 +11,15 @@
   justify-content: center;
   align-items: center;
   font-family: var(--nav);
+  text-transform: uppercase;
   font-weight: 500;
-  font-size: 18px;
+  font-size: 0.96rem;
   width: 100px;
 }
 
 .container .hoverEffect:hover {
   cursor: pointer;
-  color: rgba(7, 245, 64, 0.65);
+  color: rgba(95, 199, 98, 0.7);
 }
 
 .selected {

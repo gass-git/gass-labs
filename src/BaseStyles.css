@@ -1,24 +1,24 @@
 :root {
-  --title: rgb(219, 222, 227);
   --text: rgba(219, 222, 227, 0.7);
-  --text-h: #07f540;
+  --text-h: rgb(95, 199, 98);
   --link: rgba(219, 222, 227, 0.6);
   --subtitle: rgba(255, 255, 255, 0.6);
   --bg: #151b23;
   --light-black: #1d1d1d;
   --half-opacity-light-black: rgba(29, 29, 29, 0.5);
 
-  /* main container */
-  --main-container-bg: #1a1f25;
+  --main-container-bg: #151b23;
+  --card-bg: transparent;
+  --card-bg-hover: #212830;
 
   /* font families */
   --brand: "Oxanium", sans-serif;
   --nav: "Oxanium", sans-serif;
-  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
-  --paragraph: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: "Oxanium", sans-serif;
+  --paragraph: "Mona Sans", sans-serif;
 
-  /* font sizes */
-  --title-size: 1.5rem;
+  --title-size: 1rem;
+  --title: rgb(255, 255, 255, 0.75);
 
   /* borders */
   --border-radius: 15px;
@@ -39,15 +39,21 @@
 
 h1 {
   font-family: var(--nav);
-  font-weight: 400;
+  font-weight: 600;
   font-size: var(--title-size);
   color: var(--title);
   margin: 0;
+  text-transform: uppercase;
 }
 
 p {
   font-family: var(--paragraph);
-  font-size: 1.05rem;
+  font-size: 0.97rem;
+  font-optical-sizing: auto;
+  color: #9198a1;
+  line-height: 1.6;
+  margin-top: 0;
+  font-variation-settings: "wdth" 120;
 }
 
 a {
