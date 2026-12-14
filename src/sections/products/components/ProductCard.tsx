@@ -1,5 +1,5 @@
 import S from "./styles/ProductCard.module.css";
-import type { ProductCard } from "../types";
+import type { ProductCard } from "../../../types";
 
 export default function ProductCard({
   title,
@@ -13,7 +13,7 @@ export default function ProductCard({
   function GetSummaryJSX() {
     return (
       <div className={S.summary}>
-        <h1>{title}</h1>
+        <h2>{title}</h2>
 
         <p>{fragment}</p>
 
@@ -45,8 +45,8 @@ export default function ProductCard({
   if (imageSide == "left") {
     return (
       <div className={S.card}>
-        <div className={S.imageWrapper}>
-          <img className={S.image} src={imgSrc} />
+        <div className={S.imgBox}>
+          <img src={imgSrc} />
         </div>
 
         <GetSummaryJSX />
@@ -57,8 +57,8 @@ export default function ProductCard({
       <div className={S.card}>
         <GetSummaryJSX />
 
-        <div className={S.imageWrapper}>
-          <img className={S.image} src={imgSrc} />
+        <div className={S.imgBox}>
+          <img src={imgSrc} />
         </div>
       </div>
     );

@@ -16,6 +16,10 @@
   --title-size: 1rem;
   --title: rgb(255, 255, 255, 0.75);
 
+  /* links */
+  --link-hover-color: rgb(113, 224, 117);
+  --link-default-color: rgb(95, 199, 98);
+
   /* nav */
   --nav-font-family: "Oxanium", sans-serif;
   --nav-font-color: rgba(255, 255, 255, 0.5);
@@ -32,6 +36,9 @@
 
   /* tags */
   --tag-border: 1px solid rgba(255, 255, 255, 0.15);
+  --tag-border-radius: 5px;
+  --tag-font-color: rgba(255, 255, 255, 0.7);
+  --tag-padding: 2px 10px 3px 10px;
 }
 
 #root {
