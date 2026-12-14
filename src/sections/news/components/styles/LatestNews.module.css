@@ -1,47 +1,13 @@
-.headerFlexbox {
-  display: flex;
-  margin: 40px 10px 0 0px;
-  padding-bottom: 10px;
-  flex-direction: row;
-  justify-content: flex-end;
-}
-
-.headerFlexbox > div {
-  margin: auto 0px 0 0px;
-  padding: 5px 0 0 20px;
-  flex: 1;
-  color: rgb(255, 255, 255, 0.65);
-  text-transform: uppercase;
-  flex-wrap: wrap;
-  height: 30px;
-  display: flex;
-  font-family: var(--heading);
-  font-size: 1.4rem;
-  font-weight: 600;
-}
-
 .card {
   flex: 1;
-  padding: 30px 20px 20px 30px;
-  border: var(--border-01);
-  background-color: var(--card-bg);
-  border-radius: 5px;
+  padding: var(--card-padding);
+  border: var(--card-border);
+  border-radius: var(--card-border-radius);
 }
 
 .card:hover {
   cursor: pointer;
-  background-color: rgba(255, 255, 255, 0.05);
-}
-
-.card .readMoreLabel {
-  margin: -10px 0 10px 0;
-  opacity: 0;
-  color: var(--text-h);
-}
-
-.card:hover .readMoreLabel {
-  opacity: 1;
-  transition: opacity 0.3s ease;
+  background-color: var(--card-hover-bg);
 }
 
 .date {
@@ -49,23 +15,16 @@
   font-style: italic;
 }
 
-.newsBody {
+.card .body {
   margin: 15px 0 0 10px;
 }
 
-.col {
+.contentBox {
   display: flex;
   gap: 25px;
 }
 
-.title {
-  color: var(--title);
-  font-family: var(--heading);
-  font-size: 1.4rem;
-}
-
 .imageWrapper {
-  margin: 0 0 0 0px;
   overflow: hidden;
   width: 120px;
   max-height: 100px;

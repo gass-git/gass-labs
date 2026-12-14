@@ -4,9 +4,7 @@ import type { News } from "../../../types";
 export default function earlierNews({ data }: { data: News[] }) {
   return (
     <>
-      <div className={S.headerFlexbox}>
-        <div>earlier</div>
-      </div>
+      <h1>earlier</h1>
       <div className={S.wrapper}>
         <div className={S.grid}>
           {data.map((news, i) => (

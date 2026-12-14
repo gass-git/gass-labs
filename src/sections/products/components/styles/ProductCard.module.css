@@ -3,9 +3,9 @@
   padding: 20px 20px 20px 30px;
   display: flex;
   background-color: var(--light-black);
-  border: var(--border-01);
+  border: var(--card-border);
   gap: 30px;
-  border-radius: var(--border-radius);
+  border-radius: var(--card-border-radius);
 }
 
 .card:hover {
@@ -17,7 +17,7 @@
 }
 
 .tag {
-  border: var(--border-01);
+  border: var(--tag-border);
   border-radius: 5px;
   font-size: 0.85rem;
   color: rgba(255, 255, 255, 0.7);

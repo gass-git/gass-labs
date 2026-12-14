@@ -1,8 +1,7 @@
 .card {
   padding: 30px;
-  border: var(--border-01);
-  border-radius: var(--border-radius);
-  background-color: var(--light-black);
+  border: var(--card-border);
+  border-radius: var(--card-border-radius);
 }
 
 .introBody {

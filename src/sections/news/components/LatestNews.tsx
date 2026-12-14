@@ -40,16 +40,13 @@ export default function LatestNews({ data }: { data: News }) {
 
   return (
     <>
-      <div className={S.headerFlexbox}>
-        <div>What's new</div>
-      </div>
-      <div className={S.card} onClick={() => setShowAll(!showAll)}>
-        <div>
-          <div className={S.title}>{title}</div>
-        </div>
+      <h1>What's new</h1>
 
-        <div className={S.newsBody}>
-          <div className={S.col}>
+      <div className={S.card} onClick={() => setShowAll(!showAll)}>
+        <h2>{title}</h2>
+
+        <div className={S.body}>
+          <div className={S.contentBox}>
             <div className={S.imageWrapper}>
               <img src={imgSrc} />
             </div>
@@ -57,6 +54,8 @@ export default function LatestNews({ data }: { data: News }) {
               <NewsText all={showAll} />
             </div>
           </div>
+
+          <div>{/* TODO: show down arrow (on hover) */}</div>
         </div>
       </div>
     </>

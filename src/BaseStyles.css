@@ -4,12 +4,9 @@
   --link: rgba(219, 222, 227, 0.6);
   --subtitle: rgba(255, 255, 255, 0.6);
   --bg: #1b222c;
-  --light-black: #1d1d1d;
   --half-opacity-light-black: rgba(29, 29, 29, 0.5);
 
   --main-container-bg: rgba(255, 255, 255, 0.01);
-  --card-bg: transparent;
-  --card-bg-hover: #212830;
 
   /* font families */
   --brand: "Oxanium", sans-serif;
@@ -20,10 +17,18 @@
   --title-size: 1rem;
   --title: rgb(255, 255, 255, 0.75);
 
-  /* borders */
-  --border-radius: 15px;
-  --border-01: 1px solid rgba(255, 255, 255, 0.15);
-  --border-02: 1px solid rgba(255, 255, 255, 0.25);
+  /* site body border styles */
+  --body-border: 1px solid rgba(255, 255, 255, 0.15);
+  --body-border-radius: 15px;
+
+  /* cards */
+  --card-border: 1px solid rgba(255, 255, 255, 0.15);
+  --card-hover-bg: rgba(255, 255, 255, 0.05);
+  --card-border-radius: 5px;
+  --card-padding: 40px 20px 40px 30px;
+
+  /* tags */
+  --tag-border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 #root {
@@ -37,13 +42,23 @@
   margin: 0 auto;
 }
 
+/* body sections titles */
 h1 {
-  font-family: var(--nav);
-  font-weight: 600;
-  font-size: var(--title-size);
-  color: var(--title);
-  margin: 0;
+  margin: 60px 0 10px 20px;
+  color: rgb(255, 255, 255, 0.65);
   text-transform: uppercase;
+  font-family: var(--heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* card titles */
+h2 {
+  margin: 0;
+  color: var(--title);
+  font-family: var(--heading);
+  font-weight: 500;
+  font-size: 1.3rem;
 }
 
 p {
