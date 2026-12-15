@@ -1,62 +1,72 @@
 .card {
   display: flex;
-  gap: 30px;
   margin: 0 0 30px 0;
-  padding: var(--card-padding);
   border: var(--card-border);
   border-radius: var(--card-border-radius);
 }
 
 .card:hover {
-  background-color: var(--card-hover-bg);
-  cursor: pointer;
+  border: var(--card-border-hover);
 }
 
-.tag {
-  border: var(--tag-border);
-  border-radius: var(--tag-border-radius);
-  font-size: 0.85rem;
-  color: var(--tag-font-color);
-  padding: var(--tag-padding);
+.card:hover .cover {
+  opacity: 0.8;
 }
 
-.summary {
+.card .cover {
+  overflow: hidden;
   flex: 1;
+  max-width: 300px;
+  height: 200px;
+  border-right: var(--card-border);
+  border-radius: var(--card-border-radius) 0 0 var(--card-border-radius);
 }
 
-.linksContainer {
+.card .cover img {
+  width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  object-fit: cover;
+}
+
+.rightBox {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 20px 10px 25px;
+}
+
+.rightBox .top p {
+  margin: 10px 0 0 0;
+}
+
+.rightBox .bottom {
   display: flex;
   flex-direction: row;
   gap: 20px;
   margin-top: auto;
 }
 
-.linkWrapper {
-  flex-wrap: wrap;
+.tag {
+  border: var(--tag-border);
+  border-radius: var(--tag-border-radius);
+  font-size: var(--tag-font-size);
+  color: var(--tag-font-color);
+  padding: var(--tag-padding);
 }
 
-.linkWrapper > a {
+.rightBox .bottom .link {
+  flex-wrap: wrap;
+  align-self: center;
+}
+
+.rightBox .bottom .link > a {
   color: var(--link-default-color);
   font-size: 0.95rem;
   font-family: var(--paragraph);
   opacity: 0.7;
 }
 
-.linkWrapper > a:hover {
+.rightBox .bottom .link > a:hover {
   color: var(--link-hover-color);
-}
-
-.imgBox {
-  overflow: hidden;
-  width: 280px;
-  max-height: 140px;
-  height: auto;
-  border-radius: var(--card-border-radius);
-}
-
-.imgBox > img {
-  width: 100%;
-  height: 100%;
-  opacity: 0.8;
-  object-fit: cover;
 }

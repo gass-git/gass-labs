@@ -6,7 +6,7 @@ export default function Products() {
 
   return (
     <>
-      <h1></h1>
+      <h1>FREE & OPEN SOURCE</h1>
       <div>
         {products.map((product, i) => {
           const {
@@ -19,16 +19,18 @@ export default function Products() {
           } = product;
 
           return (
-            <ProductCard
-              title={title}
-              fragment={fragment}
-              imgSrc={imgSrc}
-              imageSide="right"
-              underDevelopment={underDevelopment}
-              repoLink={repoLink}
-              demoLink={demoLink}
-              key={i}
-            />
+            <>
+              <ProductCard
+                title={title}
+                fragment={fragment}
+                imgSrc={imgSrc}
+                imageSide="right"
+                underDevelopment={underDevelopment}
+                repoLink={repoLink}
+                demoLink={demoLink}
+                key={i}
+              />
+            </>
           );
         })}
       </div>

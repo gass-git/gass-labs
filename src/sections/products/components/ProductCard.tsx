@@ -10,16 +10,21 @@ export default function ProductCard({
   repoLink,
   demoLink,
 }: ProductCard) {
-  function GetSummaryJSX() {
-    return (
-      <div className={S.summary}>
-        <h2>{title}</h2>
+  return (
+    <div className={S.card}>
+      <div className={S.cover}>
+        <img src={imgSrc} />
+      </div>
 
-        <p>{fragment}</p>
+      <div className={S.rightBox}>
+        <div className={S.top}>
+          <h2>{title}</h2>
+          <p>{fragment}</p>
+        </div>
 
-        <div className={S.linksContainer}>
+        <div className={S.bottom}>
           {repoLink && (
-            <div className={S.linkWrapper}>
+            <div className={S.link}>
               <a href={repoLink} target="_blank">
                 repo
               </a>
@@ -27,7 +32,7 @@ export default function ProductCard({
           )}
 
           {demoLink && (
-            <div className={S.linkWrapper}>
+            <div className={S.link}>
               <a href={demoLink} target="_blank">
                 live demo
               </a>
@@ -39,28 +44,6 @@ export default function ProductCard({
           )}
         </div>
       </div>
-    );
-  }
-
-  if (imageSide == "left") {
-    return (
-      <div className={S.card}>
-        <div className={S.imgBox}>
-          <img src={imgSrc} />
-        </div>
-
-        <GetSummaryJSX />
-      </div>
-    );
-  } else {
-    return (
-      <div className={S.card}>
-        <GetSummaryJSX />
-
-        <div className={S.imgBox}>
-          <img src={imgSrc} />
-        </div>
-      </div>
-    );
-  }
+    </div>
+  );
 }
