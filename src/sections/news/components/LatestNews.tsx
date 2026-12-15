@@ -4,7 +4,13 @@ import { useState } from "react";
 
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSpaceAwesome } from "@fortawesome/free-brands-svg-icons";
-import { faGlasses } from "@fortawesome/free-solid-svg-icons";
+import {
+  faGlasses,
+  faMinus,
+  faPlus,
+  faSquareMinus,
+  faSquarePlus,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function LatestNews({ data }: { data: News }) {
   const { title, imgSrc, date, content } = data;
@@ -43,8 +49,10 @@ export default function LatestNews({ data }: { data: News }) {
             </div>
 
             <div className={S.rightItem}>
-              <FontAwesomeIcon icon={faGlasses} className={S.icon} />
-              <div className={S.label}>{showAll ? "less" : "more"}</div>
+              <FontAwesomeIcon
+                icon={showAll ? faMinus : faPlus}
+                className={S.icon}
+              />
             </div>
           </div>
 

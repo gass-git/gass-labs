@@ -52,23 +52,10 @@
 }
 
 .rightBox .header .rightItem {
-  display: flex;
   margin: 0 5px 0 0;
-  opacity: 0;
-  text-transform: uppercase;
-  color: var(--link-default-color);
-}
-
-.rightBox .header .rightItem .icon {
   font-size: 1.2rem;
-  margin-top: 0;
-  flex-wrap: wrap;
-}
-
-.rightBox .header .rightItem .label {
-  padding: 6px 0 0 5px;
-  font-size: 0.75rem;
-  min-width: 50px;
+  opacity: 0;
+  color: var(--link-default-color);
 }
 
 .textBox {
