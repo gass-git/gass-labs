@@ -27,7 +27,7 @@ export default function getProducts(): Product[] {
       demoLink: "https://gass-git.github.io/blazed-past-us/",
     },
     {
-      title: "Level Up UI - React SPA",
+      title: "Level Up UI",
       imgSrc: levelUpUi,
       fragment: `React single page application, inspired by RPG Maker design.`,
       underDevelopment: false,

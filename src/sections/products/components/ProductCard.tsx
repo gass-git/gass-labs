@@ -1,5 +1,7 @@
 import S from "./styles/ProductCard.module.css";
 import type { ProductCard } from "../../../types";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCodeBranch } from "@fortawesome/free-solid-svg-icons";
 
 export default function ProductCard({
   title,
@@ -26,7 +28,7 @@ export default function ProductCard({
           {repoLink && (
             <div className={S.link}>
               <a href={repoLink} target="_blank">
-                repo
+                <FontAwesomeIcon icon={faCodeBranch} className={S.icon} />
               </a>
             </div>
           )}
@@ -39,9 +41,7 @@ export default function ProductCard({
             </div>
           )}
 
-          {underDevelopment && (
-            <span className={S.tag}>🧪 under development</span>
-          )}
+          {underDevelopment && <div className={S.tag}>under development</div>}
         </div>
       </div>
     </div>

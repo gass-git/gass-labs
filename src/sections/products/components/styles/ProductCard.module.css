@@ -9,8 +9,16 @@
   border: var(--card-border-hover);
 }
 
-.card:hover .cover {
+.card:hover .cover img {
   opacity: 0.8;
+}
+
+.card:hover .rightBox .bottom {
+  background-color: var(--card-cover-bg-color);
+}
+
+.card:hover .rightBox h2 {
+  color: var(--h1-hover-color);
 }
 
 .card .cover {
@@ -33,7 +41,9 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  padding: 25px 20px 10px 25px;
+}
+.rightBox .top {
+  padding: 25px 20px 0px 25px;
 }
 
 .rightBox .top p {
@@ -41,6 +51,9 @@
 }
 
 .rightBox .bottom {
+  height: 40px;
+  padding-left: 25px;
+  border-top: var(--card-border);
   display: flex;
   flex-direction: row;
   gap: 20px;
@@ -50,9 +63,14 @@
 .tag {
   border: var(--tag-border);
   border-radius: var(--tag-border-radius);
+  text-transform: uppercase;
+  font-weight: 500;
   font-size: var(--tag-font-size);
   color: var(--tag-font-color);
   padding: var(--tag-padding);
+  background-color: rgba(255, 255, 255, 0.03);
+  flex-wrap: wrap;
+  align-self: center;
 }
 
 .rightBox .bottom .link {
@@ -62,11 +80,17 @@
 
 .rightBox .bottom .link > a {
   color: var(--link-default-color);
-  font-size: 0.95rem;
+  font-size: 0.75rem;
   font-family: var(--paragraph);
   opacity: 0.7;
+  text-transform: uppercase;
+  font-weight: 600;
 }
 
 .rightBox .bottom .link > a:hover {
   color: var(--link-hover-color);
+}
+
+.rightBox .bottom .link .icon {
+  font-size: 1rem;
 }
