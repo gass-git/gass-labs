@@ -4,7 +4,8 @@
 
 .card {
   border: var(--card-border);
-  margin-left: 20px;
+  border-radius: var(--card-border-radius);
+  padding: var(--card-padding);
 }
 
 .card h2 {
