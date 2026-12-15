@@ -28,13 +28,6 @@
   font-size: 1.4rem;
 }
 
-.subtitle {
-  color: var(--subtitle);
-  font-family: var(--paragraph);
-  font-size: 0.9rem;
-  text-transform: uppercase;
-}
-
 .wrapper .imgBox {
   display: flex;
   flex-direction: row;

@@ -1,11 +1,11 @@
-import sample from "../../assets/news-img-sample.png";
+import sample from "../../assets/magic.png";
 import type { News } from "../../types";
 
 export default function getNews(): News[] {
   return [
     {
-      title: "The site is now live !",
-      date: "05 December 2026",
+      title: "The site is now live!",
+      date: "05 dec 2026",
       imgSrc: sample,
       content: [
         `As you may notice, the site seems quite simple, and that's by design. We strive 

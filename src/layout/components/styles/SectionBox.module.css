@@ -22,7 +22,7 @@
 
 .about {
   margin: 0 0 0 0;
-  color: rgba(255, 255, 255, 0.4);
-  font-family: var(--nav);
+  color: rgba(255, 255, 255, 0.5);
+  font-family: var(--oxanium);
   font-size: 1rem;
 }

@@ -10,7 +10,7 @@ export default function earlierNews({ data }: { data: News[] }) {
           {data.map((news, i) => (
             <div key={i}>
               <h2>{news.title}</h2>
-              <div className={S.subtitle}>{news.date}</div>
+              <h3>{news.date}</h3>
               <p>{news.content[0]}</p>
             </div>
           ))}
