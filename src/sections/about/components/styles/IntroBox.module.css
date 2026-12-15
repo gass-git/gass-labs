@@ -1,32 +1,38 @@
 .card {
-  padding: var(--card-padding);
+  display: flex;
   border: var(--card-border);
   border-radius: var(--card-border-radius);
 }
 
-.introBody {
-  display: flex;
-  gap: 30px;
+.card:hover {
+  border: var(--card-border-hover);
 }
 
-.textWrapper {
+.card:hover .coverIcon {
+  color: var(--card-cover-icon-hover-color);
+}
+
+.leftBox {
   flex: 1;
+  padding: 25px 20px 5px 25px;
   color: var(--text);
 }
 
-.imageWrapper {
+.rightBox {
+  border-left: var(--card-border);
+  background-color: var(--card-cover-bg-color);
   max-width: 150px;
 }
 
-.imageWrapper > img {
+.rightBox > img {
   width: 100%;
   height: auto;
 }
 
-.icon {
+.coverIcon {
   border-radius: 5px;
   background-color: rgba(255, 255, 255, 0.05);
   padding: 30px;
   font-size: 45px;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--card-cover-icon-color);
 }

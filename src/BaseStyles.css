@@ -34,6 +34,7 @@
   --card-padding: 40px 20px 40px 30px;
   --card-cover-icon-color: rgba(255, 255, 255, 0.7);
   --card-cover-icon-hover-color: rgba(255, 255, 255, 0.9);
+  --card-cover-bg-color: rgba(255, 255, 255, 0.05);
 
   /* tags */
   --tag-border: 1px solid rgba(255, 255, 255, 0.15);

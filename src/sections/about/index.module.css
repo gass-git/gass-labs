@@ -1,5 +1,16 @@
-.bodyTextWrapper {
-  padding: 30px;
+.wrapper {
+  margin-bottom: 100px;
+}
+
+.card {
+  border: var(--card-border);
+  margin-left: 20px;
+}
+
+.card h2 {
+  margin-top: 30px;
+  margin-left: 0;
+  margin-bottom: 10px;
 }
 
 .fragmentTitle {
@@ -9,10 +20,10 @@
 
 .segmentWithImg {
   display: flex;
-  gap: 40px;
+  gap: 30px;
   color: var(--text);
 }
 
-.segmentWithImg > div img {
+.segmentWithImg .imgWrapper img {
   height: auto;
 }
