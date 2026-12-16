@@ -1,5 +1,11 @@
 /* global styles */
 :root {
+  --brand-font-family: "Oxanium", sans-serif;
+  --brand-font-size: 2rem;
+  --brand-font-weight: 500;
+  --brand-color: rgba(255, 255, 255, 0.7);
+  --brand-hover-color: rgba(255, 255, 255, 0.8);
+
   --nav-font-family: "Oxanium", sans-serif;
   --nav-font-color: rgba(255, 255, 255, 0.5);
   --nav-hover-font-color: rgba(255, 255, 255, 0.7);

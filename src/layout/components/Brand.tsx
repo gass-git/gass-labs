@@ -3,11 +3,9 @@ import S from "./styles/Brand.module.css";
 
 export default function Brand() {
   return (
-    <a href="/" className={S.container}>
-      <div className={S["left-container"]}>
-        <img className={S.logo} src={lab_flask} />
-      </div>
-      <div className={S["right-container"]}>GassLabs</div>
+    <a href="/" className={S.brand}>
+      <img className={S.logo} src={lab_flask} />
+      <div className={S.name}>GassLabs</div>
     </a>
   );
 }

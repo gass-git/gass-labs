@@ -1,35 +1,28 @@
-.container {
+.brand {
   display: flex;
-  height: fit-content;
+  flex-direction: row;
   text-decoration: none;
-}
-
-.logo {
-  height: 80px;
-}
-
-.container:hover .right-container {
-  color: rgba(255, 255, 255, 0.8);
-}
-
-.left-container {
-  display: flex;
-  height: fit-content;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding-bottom: 12px;
-}
-
-.right-container {
-  display: flex;
-  height: fit-content;
   margin-top: auto;
-  flex-direction: column;
-  justify-content: flex-end;
-  color: rgba(255, 255, 255, 0.7);
-  font-family: var(--brand);
-  font-weight: 500;
-  font-size: 2rem;
-  margin-left: 10px;
-  padding-bottom: 4px;
+}
+
+.brand > * {
+  flex: 1;
+  margin-top: auto;
+}
+
+.brand .logo {
+  height: 5rem;
+}
+
+.brand .name {
+  line-height: 1.4rem;
+  padding-left: 0.7rem;
+  font-size: var(--brand-font-size);
+  font-family: var(--brand-font-family);
+  color: var(--brand-color);
+  font-weight: var(--brand-font-weight);
+}
+
+.brand:hover .name {
+  color: var(--brand-hover-color);
 }
