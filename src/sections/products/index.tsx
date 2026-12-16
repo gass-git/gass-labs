@@ -1,4 +1,4 @@
-import ProductCard from "./components/ProductCard";
+import ProductCard from "./children/ProductCard";
 import getProducts from "./data";
 
 export default function Products() {
@@ -24,7 +24,6 @@ export default function Products() {
                 title={title}
                 fragment={fragment}
                 imgSrc={imgSrc}
-                imageSide="right"
                 underDevelopment={underDevelopment}
                 repoLink={repoLink}
                 demoLink={demoLink}

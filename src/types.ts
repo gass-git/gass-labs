@@ -1,22 +1,12 @@
 import type { IconDefinition } from "@fortawesome/fontawesome-common-types";
 
-export interface MediaItem {
-  title: string;
-  imgSrc: string;
-  content: string[];
-}
-
-export interface Product {
+export interface ProductCard {
   title: string;
   fragment: any;
   imgSrc: string;
   underDevelopment: boolean;
   repoLink: string;
   demoLink: string;
-}
-
-export interface ProductCard extends Product {
-  imageSide: string;
 }
 
 export interface News {

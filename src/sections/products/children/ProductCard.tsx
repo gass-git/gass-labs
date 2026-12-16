@@ -7,7 +7,6 @@ export default function ProductCard({
   title,
   fragment,
   imgSrc,
-  imageSide,
   underDevelopment,
   repoLink,
   demoLink,

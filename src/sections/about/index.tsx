@@ -1,7 +1,7 @@
 import S from "./index.module.css";
 import machineImg from "../../assets/machine_01.png";
 import vikingImg from "../../assets/viking_boy.png";
-import IntroBox from "./components/IntroBox";
+import IntroBox from "./children/IntroBox";
 
 export default function About() {
   return (

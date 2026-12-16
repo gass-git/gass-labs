@@ -1,7 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router";
 import S from "./App.module.css";
 import floatingIsland from "./assets/floating-island.png";
-import { Brand, Footer, Nav, NavDrawer, SectionBox } from "./layout/components";
+import { Brand, Footer, Nav, NavDrawer, SectionBox } from "./components";
 import { News, Products, About } from "./sections";
 
 export default function App() {
