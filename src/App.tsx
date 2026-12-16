@@ -1,6 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router";
 import S from "./App.module.css";
-import topBanner from "./assets/top-banner.png";
+import floatingIsland from "./assets/floating-island.png";
 import { Brand, Footer, Nav, NavDrawer, SectionBox } from "./layout/components";
 import { News, Products, About } from "./sections";
 
@@ -23,7 +23,7 @@ export default function App() {
       <div className={S.pageBody}>
         <div className={S.banner}>
           <div className={S.leftSide}>
-            <img src={topBanner} />
+            <img src={floatingIsland} />
           </div>
           <div className={S.rightSide}>
             <SectionBox />

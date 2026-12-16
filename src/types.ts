@@ -1,3 +1,8 @@
+import type {
+  IconDefinition,
+  IconName,
+} from "@fortawesome/fontawesome-common-types";
+
 export interface MediaItem {
   title: string;
   imgSrc: string;
@@ -17,8 +22,11 @@ export interface ProductCard extends Product {
   imageSide: string;
 }
 
-export interface News extends MediaItem {
+export interface News {
+  title: string;
   date: string;
+  faIcon: IconDefinition | null;
+  content: Array<string>;
 }
 
 export interface SectionBox {

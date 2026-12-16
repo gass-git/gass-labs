@@ -1,19 +1,11 @@
 import S from "./styles/LatestNews.module.css";
 import type { News } from "../../../types";
 import { useState } from "react";
-
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faSpaceAwesome } from "@fortawesome/free-brands-svg-icons";
-import {
-  faGlasses,
-  faMinus,
-  faPlus,
-  faSquareMinus,
-  faSquarePlus,
-} from "@fortawesome/free-solid-svg-icons";
+import { faMinus, faPlus } from "@fortawesome/free-solid-svg-icons";
 
 export default function LatestNews({ data }: { data: News }) {
-  const { title, imgSrc, date, content } = data;
+  const { title, date, faIcon, content } = data;
   const [showAll, setShowAll] = useState(false);
 
   function NewsText({
@@ -38,7 +30,7 @@ export default function LatestNews({ data }: { data: News }) {
 
       <div className={S.card} onClick={() => setShowAll(!showAll)}>
         <div className={S.leftBox}>
-          <FontAwesomeIcon icon={faSpaceAwesome} className={S.coverIcon} />
+          {faIcon && <FontAwesomeIcon icon={faIcon} className={S.coverIcon} />}
         </div>
 
         <div className={S.rightBox}>

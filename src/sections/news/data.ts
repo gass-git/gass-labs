@@ -1,4 +1,4 @@
-import sample from "../../assets/magic.png";
+import { faSpaceAwesome } from "@fortawesome/free-brands-svg-icons";
 import type { News } from "../../types";
 
 export default function getNews(): News[] {
@@ -6,7 +6,7 @@ export default function getNews(): News[] {
     {
       title: "The site is now live!",
       date: "05 dec 2026",
-      imgSrc: sample,
+      faIcon: faSpaceAwesome,
       content: [
         `As you can notice, the site seems quite minimal and some might think building it was 
         a walk in the park. Even though AI can support and boost development, the creative process is still 
@@ -27,13 +27,13 @@ export default function getNews(): News[] {
     {
       title: "More news coming soon",
       date: "",
-      imgSrc: sample,
+      faIcon: null,
       content: ["EMPTY"],
     },
     {
       title: "More news coming soon",
       date: "",
-      imgSrc: sample,
+      faIcon: null,
       content: ["EMPTY"],
     },
   ];
