@@ -1,5 +1,15 @@
-/* global styles */
 :root {
+  --body-bg-color: #1b222c;
+  --main-site-container-bg: rgba(255, 255, 255, 0.01);
+
+  --link: rgba(219, 222, 227, 0.6);
+  --link-hover-color: rgb(113, 224, 117);
+  --link-default-color: rgb(95, 199, 98);
+
+  /* font families */
+  --oxanium: "Oxanium", sans-serif;
+  --mona-sans: "Mona Sans", sans-serif;
+
   --brand-font-family: "Oxanium", sans-serif;
   --brand-font-size: 2rem;
   --brand-font-weight: 500;
@@ -14,27 +24,11 @@
   --nav-font-size: 0.96rem;
   --nav-font-weight: 500;
 
-  --text-h: rgb(95, 199, 98);
-  --link: rgba(219, 222, 227, 0.6);
-  --bg: #1b222c;
-  --half-opacity-light-black: rgba(29, 29, 29, 0.5);
-
-  --main-container-bg: rgba(255, 255, 255, 0.01);
-
-  /* font families */
-  --oxanium: "Oxanium", sans-serif;
-  --mona-sans: "Mona Sans", sans-serif;
-
   --h1-color: rgb(255, 255, 255, 0.65);
   --h1-hover-color: rgb(255, 255, 255, 0.85);
   --h2-color: rgb(255, 255, 255, 0.7);
   --h3-color: rgba(255, 255, 255, 0.4);
 
-  /* links */
-  --link-hover-color: rgb(113, 224, 117);
-  --link-default-color: rgb(95, 199, 98);
-
-  /* cards */
   --card-border: 1px solid rgba(255, 255, 255, 0.15);
   --card-border-hover: 1px solid rgba(255, 255, 255, 0.25);
   --card-hover-bg: rgba(255, 255, 255, 0.05);
@@ -44,7 +38,6 @@
   --card-cover-icon-hover-color: rgba(255, 255, 255, 0.9);
   --card-cover-bg-color: rgba(255, 255, 255, 0.05);
 
-  /* tags */
   --tag-border: 1px solid rgba(255, 255, 255, 0.2);
   --tag-border-radius: 5px;
   --tag-font-size: 0.75rem;
@@ -61,6 +54,11 @@
   max-width: 100%;
   min-height: 100svh;
   margin: 0 auto;
+}
+
+body {
+  background-color: var(--body-bg-color);
+  margin: 0;
 }
 
 /* body sections titles */
@@ -109,9 +107,4 @@ a {
 
 a:hover {
   color: var(--text);
-}
-
-body {
-  background-color: var(--bg);
-  margin: 0;
 }

@@ -16,7 +16,7 @@
 }
 
 .pageBody {
-  background: var(--main-container-bg);
+  background: var(--main-site-container-bg);
   margin: 0 0 100px 0;
   border: var(--border);
   border-radius: var(--border-radius);
