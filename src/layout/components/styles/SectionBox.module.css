@@ -1,14 +1,13 @@
 .centerContent {
   display: flex;
   align-items: center;
-  justify-content: center;
   min-height: 100%;
 }
 
 .wrapper {
   width: 250px;
   height: 150px;
-  padding: 20px;
+  padding: 0;
 }
 
 .title {

@@ -22,10 +22,10 @@ export default function App() {
 
       <div className={S.pageBody}>
         <div className={S.banner}>
-          <div>
+          <div className={S.leftSide}>
             <img src={topBanner} />
           </div>
-          <div>
+          <div className={S.rightSide}>
             <SectionBox />
           </div>
         </div>
