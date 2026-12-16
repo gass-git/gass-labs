@@ -1,48 +1,40 @@
-:local(:root) {
-  --top-bar-padding: 0 15px 10px 25px;
-  --top-bar-margin: 30px 0 0 0;
-
-  --border: 1px solid rgba(255, 255, 255, 0.15);
-  --border-radius: 10px;
-}
-
 .topBar {
   display: flex;
   height: fit-content;
+  justify-content: space-between;
   margin: var(--top-bar-margin);
   padding: var(--top-bar-padding);
   color: var(--text);
-  justify-content: space-between;
 }
 
 .pageBody {
-  background: var(--main-site-container-bg);
-  margin: 0 0 100px 0;
-  border: var(--border);
-  border-radius: var(--border-radius);
+  margin: 0 0 6.3rem 0;
+  background: var(--main-container-bg);
+  border: var(--main-container-border);
+  border-radius: var(--main-container-border-radius);
 }
 
 .navDrawer {
-  height: 0px;
+  height: 0rem;
 }
 
 .banner {
   display: flex;
   color: white;
   overflow: hidden;
-  height: 320px;
+  height: 20rem;
   background-color: rgba(255, 255, 255, 0);
-  border-bottom: var(--border);
+  border-bottom: var(--main-container-border);
 }
 
 .banner .leftSide {
   overflow: hidden;
-  min-width: 550px;
+  min-width: 34.4rem;
   flex: 1;
 }
 
 .banner .leftSide img {
-  margin: 30px 0 0 50px;
+  margin: 1.9rem 0 0 3.1rem;
   animation: float 12s ease-in-out infinite;
   opacity: 0.9;
 }
@@ -52,13 +44,13 @@
 }
 
 .contentSlot {
-  margin: 0 40px 60px 40px;
-  min-height: 600px;
+  margin: 0 2.5rem 3.8rem 2.5rem;
+  min-height: 37.5rem;
 }
 
 .footerSlot {
   height: auto;
-  border-top: var(--border);
+  border-top: var(--main-container-border);
 }
 
 @keyframes float {
@@ -66,7 +58,7 @@
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-20px);
+    transform: translateY(-1.3rem);
   }
   100% {
     transform: translateY(0);

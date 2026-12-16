@@ -1,14 +1,16 @@
 :root {
   --body-bg-color: #1b222c;
-  --main-site-container-bg: rgba(255, 255, 255, 0.01);
 
-  --link: rgba(219, 222, 227, 0.6);
-  --link-hover-color: rgb(113, 224, 117);
-  --link-default-color: rgb(95, 199, 98);
+  --main-container-bg: rgba(255, 255, 255, 0.01);
+  --main-container-border: 1px solid rgba(255, 255, 255, 0.15);
+  --main-container-border-radius: 0.6rem;
 
   /* font families */
   --oxanium: "Oxanium", sans-serif;
   --mona-sans: "Mona Sans", sans-serif;
+
+  --top-bar-padding: 0 1rem 0.6rem 1.5rem;
+  --top-bar-margin: 3rem 0 0.5rem 0;
 
   --brand-font-family: "Oxanium", sans-serif;
   --brand-font-size: 2rem;
@@ -20,9 +22,13 @@
   --nav-font-color: rgba(255, 255, 255, 0.5);
   --nav-hover-font-color: rgba(255, 255, 255, 0.7);
   --nav-selected-font-color: rgb(95, 199, 98);
-  --nav-margin: 10px 0 10px 0;
+  --nav-margin: 0.6rem 0 0.6rem 0;
   --nav-font-size: 0.96rem;
   --nav-font-weight: 500;
+
+  --link: rgba(219, 222, 227, 0.6);
+  --link-hover-color: rgb(113, 224, 117);
+  --link-default-color: rgb(95, 199, 98);
 
   --h1-color: rgb(255, 255, 255, 0.65);
   --h1-hover-color: rgb(255, 255, 255, 0.85);
@@ -32,17 +38,17 @@
   --card-border: 1px solid rgba(255, 255, 255, 0.15);
   --card-border-hover: 1px solid rgba(255, 255, 255, 0.25);
   --card-hover-bg: rgba(255, 255, 255, 0.05);
-  --card-border-radius: 5px;
-  --card-padding: 40px 20px 40px 30px;
+  --card-border-radius: 0.3rem;
+  --card-padding: 2.5rem 1.3rem 2.5rem 1.9rem;
   --card-cover-icon-color: rgba(255, 255, 255, 0.7);
   --card-cover-icon-hover-color: rgba(255, 255, 255, 0.9);
   --card-cover-bg-color: rgba(255, 255, 255, 0.05);
 
   --tag-border: 1px solid rgba(255, 255, 255, 0.2);
-  --tag-border-radius: 5px;
+  --tag-border-radius: 0.3rem;
   --tag-font-size: 0.75rem;
   --tag-font-color: rgba(255, 255, 255, 0.6);
-  --tag-padding: 5px 10px 1px 10px;
+  --tag-padding: 0.3rem 0.6rem 0.1rem 0.6rem;
 }
 
 #root {
@@ -61,7 +67,7 @@ body {
   margin: 0;
 }
 
-/* body sections titles */
+/* body section titles */
 h1 {
   margin: 60px 0 15px 20px;
   color: var(--h1-color);
@@ -71,7 +77,7 @@ h1 {
   font-weight: 600;
 }
 
-/* cards titles */
+/* card titles */
 h2 {
   margin: 0;
   color: var(--h2-color);
@@ -80,7 +86,7 @@ h2 {
   font-size: 1.3rem;
 }
 
-/* cards subtitles */
+/* card subtitles */
 h3 {
   margin: 0;
   color: var(--h3-color);
