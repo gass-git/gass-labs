@@ -1,6 +1,6 @@
 .container {
   display: flex;
-  height: 115px;
+  height: fit-content;
   text-decoration: none;
 }
 
@@ -14,6 +14,7 @@
 
 .left-container {
   display: flex;
+  height: fit-content;
   flex-direction: column;
   justify-content: flex-end;
   padding-bottom: 12px;
@@ -21,6 +22,8 @@
 
 .right-container {
   display: flex;
+  height: fit-content;
+  margin-top: auto;
   flex-direction: column;
   justify-content: flex-end;
   color: rgba(255, 255, 255, 0.7);

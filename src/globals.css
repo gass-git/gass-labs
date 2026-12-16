@@ -1,4 +1,13 @@
+/* global styles */
 :root {
+  --nav-font-family: "Oxanium", sans-serif;
+  --nav-font-color: rgba(255, 255, 255, 0.5);
+  --nav-hover-font-color: rgba(255, 255, 255, 0.7);
+  --nav-selected-font-color: rgb(95, 199, 98);
+  --nav-margin: 10px 0 10px 0;
+  --nav-font-size: 0.96rem;
+  --nav-font-weight: 500;
+
   --text-h: rgb(95, 199, 98);
   --link: rgba(219, 222, 227, 0.6);
   --bg: #1b222c;
@@ -18,14 +27,6 @@
   /* links */
   --link-hover-color: rgb(113, 224, 117);
   --link-default-color: rgb(95, 199, 98);
-
-  /* nav */
-  --nav-font-family: "Oxanium", sans-serif;
-  --nav-font-color: rgba(255, 255, 255, 0.5);
-
-  /* site body border styles */
-  --body-border: 1px solid rgba(255, 255, 255, 0.15);
-  --body-border-radius: 15px;
 
   /* cards */
   --card-border: 1px solid rgba(255, 255, 255, 0.15);

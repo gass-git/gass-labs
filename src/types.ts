@@ -1,7 +1,4 @@
-import type {
-  IconDefinition,
-  IconName,
-} from "@fortawesome/fontawesome-common-types";
+import type { IconDefinition } from "@fortawesome/fontawesome-common-types";
 
 export interface MediaItem {
   title: string;

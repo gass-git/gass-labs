@@ -1,32 +1,28 @@
-.container {
+.nav {
   display: flex;
-  height: 100%;
-  justify-content: space-evenly;
-  align-items: flex-end;
+  margin-top: auto;
 }
 
-.container > div {
-  font-family: var(--nav-font-family);
-  margin-bottom: 10px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.nav > div {
+  width: 6rem;
+  text-align: center;
   text-transform: uppercase;
-  font-weight: 500;
-  font-size: 0.96rem;
-  width: 100px;
+  font-family: var(--nav-font-family);
+  margin-bottom: var(--nav-margin);
+  font-weight: var(--nav-font-weight);
+  font-size: var(--nav-font-size);
 }
 
-.container .hoverEffect {
+.nav .selected {
+  cursor: pointer;
+  color: var(--nav-selected-font-color);
+}
+
+.nav .hoverEffect {
   color: var(--nav-font-color);
 }
 
-.container .hoverEffect:hover {
+.nav .hoverEffect:hover {
   cursor: pointer;
-  color: rgba(255, 255, 255, 0.7);
-}
-
-.selected {
-  cursor: pointer;
-  color: var(--text-h);
+  color: var(--nav-hover-font-color);
 }

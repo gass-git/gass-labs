@@ -8,12 +8,8 @@ export default function App() {
   return (
     <BrowserRouter basename="">
       <div className={S.topBar}>
-        <div>
-          <Brand />
-        </div>
-        <div>
-          <Nav />
-        </div>
+        <Brand />
+        <Nav />
       </div>
 
       <div className={S.NavDrawer}>

@@ -14,7 +14,7 @@ export default function Nav() {
     pathnameList.includes(location.pathname);
 
   return (
-    <div className={S.container}>
+    <div className={S.nav}>
       {routes.map((el) => (
         <div
           onClick={() => navigate(el.pathnameList[0])}
