@@ -1,46 +1,39 @@
 import S from "./styles/ProductCard.module.css";
-import type { ProductCard } from "../../../types";
+import type { Product } from "../../../types";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCodeBranch } from "@fortawesome/free-solid-svg-icons";
 
-export default function ProductCard({
-  title,
-  fragment,
-  imgSrc,
-  underDevelopment,
-  repoLink,
-  demoLink,
-}: ProductCard) {
+export default function ProductCard({ ...p }: Product) {
   return (
     <div className={S.card}>
       <div className={S.cover}>
-        <img src={imgSrc} />
+        <img src={p.imgSrc} />
       </div>
 
       <div className={S.rightBox}>
         <div className={S.top}>
-          <h2>{title}</h2>
-          <p>{fragment}</p>
+          <h2>{p.title}</h2>
+          <p>{p.fragment}</p>
         </div>
 
         <div className={S.bottom}>
-          {repoLink && (
+          {p.repoLink && (
             <div className={S.link}>
-              <a href={repoLink} target="_blank">
+              <a href={p.repoLink} target="_blank">
                 <FontAwesomeIcon icon={faCodeBranch} className={S.icon} />
               </a>
             </div>
           )}
 
-          {demoLink && (
+          {p.demoLink && (
             <div className={S.link}>
-              <a href={demoLink} target="_blank">
+              <a href={p.demoLink} target="_blank">
                 live demo
               </a>
             </div>
           )}
 
-          {underDevelopment && <div className={S.tag}>under development</div>}
+          {p.underDevelopment && <div className={S.tag}>under development</div>}
         </div>
       </div>
     </div>

@@ -8,28 +8,17 @@ export default function Products() {
     <>
       <h1>FREE & OPEN SOURCE</h1>
       <div>
-        {products.map((product, i) => {
-          const {
-            title,
-            fragment,
-            imgSrc,
-            underDevelopment,
-            repoLink,
-            demoLink,
-          } = product;
-
+        {products.map((p, i) => {
           return (
-            <>
-              <ProductCard
-                title={title}
-                fragment={fragment}
-                imgSrc={imgSrc}
-                underDevelopment={underDevelopment}
-                repoLink={repoLink}
-                demoLink={demoLink}
-                key={i}
-              />
-            </>
+            <ProductCard
+              title={p.title}
+              fragment={p.fragment}
+              imgSrc={p.imgSrc}
+              underDevelopment={p.underDevelopment}
+              repoLink={p.repoLink}
+              demoLink={p.demoLink}
+              key={i}
+            />
           );
         })}
       </div>

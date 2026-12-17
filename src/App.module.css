@@ -1,4 +1,4 @@
-.topBar {
+.top {
   display: flex;
   height: fit-content;
   justify-content: space-between;
@@ -7,14 +7,14 @@
   color: var(--text);
 }
 
-.pageBody {
+.page {
   margin: 0 0 6.3rem 0;
   background: var(--main-container-bg);
   border: var(--main-container-border);
   border-radius: var(--main-container-border-radius);
 }
 
-.navDrawer {
+.drawer {
   height: 0rem;
 }
 
@@ -27,28 +27,28 @@
   border-bottom: var(--main-container-border);
 }
 
-.banner .leftSide {
+.banner .left {
   overflow: hidden;
   min-width: 34.4rem;
   flex: 1;
 }
 
-.banner .leftSide img {
+.banner .left img {
   margin: 1.9rem 0 0 3.1rem;
   animation: float 12s ease-in-out infinite;
   opacity: 0.9;
 }
 
-.banner .rightSide {
+.banner .right {
   flex: 1;
 }
 
-.contentSlot {
+.section {
   margin: 0 2.5rem 3.8rem 2.5rem;
   min-height: 37.5rem;
 }
 
-.footerSlot {
+.footer {
   height: auto;
   border-top: var(--main-container-border);
 }

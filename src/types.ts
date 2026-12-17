@@ -1,8 +1,14 @@
 import type { IconDefinition } from "@fortawesome/fontawesome-common-types";
 
-type SectionBoxData = Record<string, { name: string; about: string }>;
+type SectionBoxData = Record<string, { title: string; about: string }>;
 
-interface ProductCard {
+type NavRoute = {
+  path: string;
+  el: React.JSX.Element;
+  name: string;
+};
+
+interface Product {
   title: string;
   fragment: string;
   imgSrc: string;
@@ -23,4 +29,4 @@ interface SectionBox {
   about: string;
 }
 
-export type { ProductCard, SectionBoxData, SectionBox, News };
+export type { Product, SectionBoxData, SectionBox, News, NavRoute };

@@ -1,41 +1,36 @@
-import { BrowserRouter, Route, Routes } from "react-router";
+import { BrowserRouter } from "react-router";
 import S from "./App.module.css";
 import floatingIsland from "./assets/floating-island.png";
 import { Brand, Footer, Nav, NavDrawer, SectionBox } from "./components";
-import { News, Products, About } from "./sections";
+import { MountRouteSection } from "./router";
 
 export default function App() {
   return (
     <BrowserRouter basename="">
-      <div className={S.topBar}>
+      <div className={S.top}>
         <Brand />
         <Nav />
       </div>
 
-      <div className={S.NavDrawer}>
+      <div className={S.drawer}>
         <NavDrawer />
       </div>
 
-      <div className={S.pageBody}>
+      <div className={S.page}>
         <div className={S.banner}>
-          <div className={S.leftSide}>
+          <div className={S.left}>
             <img src={floatingIsland} />
           </div>
-          <div className={S.rightSide}>
+          <div className={S.right}>
             <SectionBox />
           </div>
         </div>
 
-        <div className={S.contentSlot}>
-          <Routes>
-            <Route path="/" element={<News />} key={0} />
-            <Route path="/news" element={<News />} key={1} />
-            <Route path="/products" element={<Products />} key={2} />
-            <Route path="/about" element={<About />} key={3} />
-          </Routes>
+        <div className={S.section}>
+          <MountRouteSection />
         </div>
 
-        <div className={S.footerSlot}>
+        <div className={S.footer}>
           <Footer />
         </div>
       </div>
