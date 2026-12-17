@@ -1,5 +1,5 @@
 /* TODO: show on small devices */
 
-export default function NavDrawer() {
+export default function MobileNav() {
   return <></>;
 }

@@ -1,7 +1,8 @@
 import Footer from "./Footer";
 import Brand from "./Brand";
 import Nav from "./Nav";
-import NavDrawer from "./NavDrawer";
+import MobileNav from "./MobileNav";
 import SectionBox from "./SectionBox";
+import Banner from "./Banner";
 
-export { Footer, Brand, Nav, NavDrawer, SectionBox };
+export { Banner, Footer, Brand, Nav, MobileNav, SectionBox };

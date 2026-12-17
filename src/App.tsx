@@ -1,7 +1,6 @@
 import { BrowserRouter } from "react-router";
 import S from "./App.module.css";
-import floatingIsland from "./assets/floating-island.png";
-import { Brand, Footer, Nav, NavDrawer, SectionBox } from "./components";
+import { Banner, Brand, Footer, Nav, MobileNav } from "./components";
 import { MountRouteSection } from "./router";
 
 export default function App() {
@@ -12,20 +11,10 @@ export default function App() {
         <Nav />
       </div>
 
-      <div className={S.drawer}>
-        <NavDrawer />
-      </div>
+      <MobileNav />
 
       <div className={S.page}>
-        <div className={S.banner}>
-          <div className={S.left}>
-            <img src={floatingIsland} />
-          </div>
-          <div className={S.right}>
-            <SectionBox />
-          </div>
-        </div>
-
+        <Banner />
         <div className={S.section}>
           <MountRouteSection />
         </div>
