@@ -14,6 +14,13 @@
   border-radius: var(--main-container-border-radius);
 }
 
+@media (width < 60rem) {
+  .page {
+    border: none;
+    background: none;
+  }
+}
+
 .section {
   margin: 0 2.5rem 3.8rem 2.5rem;
   min-height: 37.5rem;
@@ -22,16 +29,4 @@
 .footer {
   height: auto;
   border-top: var(--main-container-border);
-}
-
-@keyframes float {
-  0% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-1.3rem);
-  }
-  100% {
-    transform: translateY(0);
-  }
 }

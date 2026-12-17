@@ -29,6 +29,7 @@
   --link: rgba(219, 222, 227, 0.6);
   --link-hover-color: rgb(113, 224, 117);
   --link-default-color: rgb(95, 199, 98);
+  --link-font-family: "Oxanium", sans-serif;
 
   --h1-color: rgb(255, 255, 255, 0.65);
   --h1-hover-color: rgb(255, 255, 255, 0.85);
@@ -46,19 +47,18 @@
 
   --tag-border: 1px solid rgba(255, 255, 255, 0.2);
   --tag-border-radius: 0.3rem;
+  --tag-font-family: "Oxanium", sans-serif;
   --tag-font-size: 0.75rem;
   --tag-font-color: rgba(255, 255, 255, 0.6);
   --tag-padding: 0.3rem 0.6rem 0.1rem 0.6rem;
 }
 
 #root {
-  width: 900px;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-  font-family: var(--oxanium);
+  width: 57rem;
   max-width: 100%;
   min-height: 100svh;
+  display: flex;
+  flex-direction: column;
   margin: 0 auto;
 }
 

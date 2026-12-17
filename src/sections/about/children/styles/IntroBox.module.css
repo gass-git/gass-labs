@@ -12,26 +12,26 @@
   color: var(--card-cover-icon-hover-color);
 }
 
-.leftBox {
+.card .left {
   flex: 1;
   padding: 25px 20px 5px 25px;
   color: var(--text);
 }
 
-.rightBox {
+.card .right {
   border-left: var(--card-border);
   background-color: var(--card-cover-bg-color);
   max-width: 150px;
+  height: auto;
 }
 
-.rightBox > img {
+.card .right > img {
   width: 100%;
   height: auto;
 }
 
 .coverIcon {
   border-radius: 5px;
-  background-color: rgba(255, 255, 255, 0.05);
   padding: 30px;
   font-size: 45px;
   color: var(--card-cover-icon-color);

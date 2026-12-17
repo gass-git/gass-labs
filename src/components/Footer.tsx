@@ -8,7 +8,7 @@ import {
 
 export default function Footer() {
   return (
-    <div className={S.container}>
+    <div className={S.footer}>
       <div className={S.leftWrapper}>
         <div className={S.brand}>© GassLabs 2026</div>
         <div className={S.subBrand}>Software Crafted by Humans</div>
