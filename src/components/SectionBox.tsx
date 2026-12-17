@@ -1,9 +1,10 @@
 import { useLocation } from "react-router";
 import S from "./styles/SectionBox.module.css";
+import type { SectionBoxData } from "../types";
 
 export default function SectionBox() {
   const location = useLocation();
-  const data: Record<string, { name: string; about: string }> = {
+  const data: SectionBoxData = {
     "/": { name: "On the burner", about: "Stay up to date with the latest " },
     "/news": {
       name: "On the burner",

@@ -1,22 +1,26 @@
 import type { IconDefinition } from "@fortawesome/fontawesome-common-types";
 
-export interface ProductCard {
+type SectionBoxData = Record<string, { name: string; about: string }>;
+
+interface ProductCard {
   title: string;
-  fragment: any;
+  fragment: string;
   imgSrc: string;
   underDevelopment: boolean;
   repoLink: string;
   demoLink: string;
 }
 
-export interface News {
+interface News {
   title: string;
   date: string;
   faIcon: IconDefinition | null;
   content: Array<string>;
 }
 
-export interface SectionBox {
-  title: string | undefined;
+interface SectionBox {
+  title: string;
   about: string;
 }
+
+export type { ProductCard, SectionBoxData, SectionBox, News };
