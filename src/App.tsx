@@ -8,10 +8,10 @@ export default function App() {
     <BrowserRouter basename="">
       <div className={S.top}>
         <Brand />
-        <Nav />
+        <Nav showAboveWidth={600} />
       </div>
 
-      <MobileNav />
+      <MobileNav showBelowWidth={600} />
 
       <div className={S.page}>
         <Banner />

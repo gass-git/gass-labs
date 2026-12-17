@@ -1,0 +1,28 @@
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+.mobileNav > div {
+  padding: 0.5rem 0 0.5rem 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: var(--nav-font-family);
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.mobileNav .selected {
+  cursor: pointer;
+  color: var(--nav-selected-font-color);
+}
+
+.mobileNav .hoverEffect {
+  color: var(--nav-font-color);
+}
+
+.mobileNav .hoverEffect:hover {
+  cursor: pointer;
+  color: var(--nav-hover-font-color);
+}

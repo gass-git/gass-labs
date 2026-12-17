@@ -8,6 +8,9 @@ type NavRoute = {
   name: string;
 };
 
+type ShowBelowWidth = { showBelowWidth: number };
+type ShowAboveWidth = { showAboveWidth: number };
+
 interface Product {
   title: string;
   fragment: string;
@@ -29,4 +32,12 @@ interface SectionBox {
   about: string;
 }
 
-export type { Product, SectionBoxData, SectionBox, News, NavRoute };
+export type {
+  Product,
+  SectionBoxData,
+  SectionBox,
+  News,
+  NavRoute,
+  ShowAboveWidth,
+  ShowBelowWidth,
+};
