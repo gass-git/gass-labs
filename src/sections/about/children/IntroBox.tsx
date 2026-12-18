@@ -13,7 +13,7 @@ export default function introBox() {
         </p>
       </div>
       <div className={S.right}>
-        <FontAwesomeIcon icon={faFlask} className={S.coverIcon} />
+        <FontAwesomeIcon icon={faFlask} className={S.icon} />
       </div>
     </div>
   );
