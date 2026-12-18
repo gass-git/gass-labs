@@ -1,6 +1,7 @@
 import type { IconDefinition } from "@fortawesome/fontawesome-common-types";
 
 type SectionBoxData = Record<string, { title: string; about: string }>;
+type NewsText = { all: boolean; paragraph?: number };
 
 type NavRoute = {
   path: string;
@@ -40,4 +41,5 @@ export type {
   NavRoute,
   ShowAboveWidth,
   ShowBelowWidth,
+  NewsText,
 };
