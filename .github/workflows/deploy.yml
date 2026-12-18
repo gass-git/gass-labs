@@ -7,7 +7,7 @@ on:
     paths-ignore:
       - "README.md"
       - "LICENSE"
-      - "*.yml"
+      - "**/*.yml"
       - "*.md"
       - ".prettierignore"
       - ".prettierr.json"
