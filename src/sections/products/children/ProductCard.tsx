@@ -6,11 +6,11 @@ import { faCodeBranch } from "@fortawesome/free-solid-svg-icons";
 export default function ProductCard({ ...p }: Product) {
   return (
     <div className={S.card}>
-      <div className={S.cover}>
+      <div className={S.left}>
         <img src={p.imgSrc} />
       </div>
 
-      <div className={S.rightBox}>
+      <div className={S.right}>
         <div className={S.top}>
           <h2>{p.title}</h2>
           <p>{p.fragment}</p>

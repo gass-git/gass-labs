@@ -1,5 +1,7 @@
 .card {
   display: flex;
+  overflow: hidden;
+  flex-direction: row;
   margin: 0 0 30px 0;
   border: var(--card-border);
   border-radius: var(--card-border-radius);
@@ -9,48 +11,48 @@
   border: var(--card-border-hover);
 }
 
-.card:hover .cover img {
+.card:hover .left img {
   opacity: 0.8;
 }
 
-.card:hover .rightBox .bottom {
-  background-color: var(--card-cover-bg-color);
+.card:hover .right .bottom {
+  background-color: var(--card-left-bg-color);
 }
 
-.card:hover .rightBox h2 {
+.card:hover .right h2 {
   color: var(--h1-hover-color);
 }
 
-.card .cover {
-  overflow: hidden;
-  flex: 1;
-  max-width: 300px;
+.card .left {
+  flex: 0.5;
   height: 200px;
+  max-height: 200px;
   border-right: var(--card-border);
   border-radius: var(--card-border-radius) 0 0 var(--card-border-radius);
 }
 
-.card .cover img {
+.card .left img {
   width: 100%;
   height: 100%;
+  max-height: 250px;
   opacity: 0.7;
   object-fit: cover;
 }
 
-.rightBox {
+.card .right {
   flex: 1;
   display: flex;
   flex-direction: column;
 }
-.rightBox .top {
-  padding: 25px 20px 0px 25px;
+.card .right .top {
+  padding: 25px 20px 20px 25px;
 }
 
-.rightBox .top p {
+.card .right .top p {
   margin: 10px 0 0 0;
 }
 
-.rightBox .bottom {
+.card .right .bottom {
   height: 40px;
   padding-left: 25px;
   border-top: var(--card-border);
@@ -74,13 +76,13 @@
   align-self: center;
 }
 
-.rightBox .bottom .link {
+.card .right .bottom .link {
   font-family: var(--link-font-family);
   flex-wrap: wrap;
   align-self: center;
 }
 
-.rightBox .bottom .link > a {
+.card .right .bottom .link > a {
   color: var(--link-default-color);
   font-size: 0.75rem;
   opacity: 0.7;
@@ -88,10 +90,30 @@
   font-weight: 600;
 }
 
-.rightBox .bottom .link > a:hover {
+.card .right .bottom .link > a:hover {
   color: var(--link-hover-color);
 }
 
-.rightBox .bottom .link .icon {
+.card .right .bottom .link .icon {
   font-size: 1rem;
+}
+
+@media (width < 700px) {
+  .card {
+    flex-direction: column;
+    margin: 0 0 50px 0;
+  }
+
+  .card .left {
+    flex: 1;
+    height: 250px;
+    max-height: 250px;
+    border-right: none;
+    border-bottom: var(--card-border);
+  }
+
+  .card .right .top {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
 }
