@@ -10,6 +10,7 @@ export default function About() {
       <IntroBox />
 
       <h1>Craftmanship & Drive</h1>
+
       <div className={S.card}>
         <p>
           We believe software should be carefully handcrafted, thoughtfully
@@ -19,7 +20,7 @@ export default function About() {
         </p>
         <div className={S.segmentWithImg}>
           <div className={S.imgWrapper}>
-            <img src={machineImg} style={{ width: "200px" }} />
+            <img src={machineImg} style={{ width: "100%" }} />
           </div>
           <div>
             <p>
@@ -51,7 +52,7 @@ export default function About() {
             </p>
           </div>
           <div className={S.imgWrapper}>
-            <img src={vikingImg} style={{ width: "120px" }} />
+            <img src={vikingImg} />
           </div>
         </div>
 
