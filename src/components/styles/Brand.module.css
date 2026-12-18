@@ -2,8 +2,8 @@
   display: flex;
   flex: 1;
   flex-direction: row;
-  text-decoration: none;
   margin-top: auto;
+  cursor: pointer;
 }
 
 .brand > * {
