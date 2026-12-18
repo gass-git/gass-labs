@@ -60,19 +60,14 @@ export default function About() {
 
         <p>
           Confined to a particular kind of software, it makes us sad. If we have
-          an idea we really desire to pursue such as a games, a web
-          applications, a library, a tools, or something entirely different, we
-          say yes.
+          an idea we really desire to pursue such as a game, a web application,
+          a tool or something entirely different, we say yes.
         </p>
         <p>
           Above all, work should be fun and something we wake up happy about:
-          why shouldn't work be fun ? it should, it is what we will do most in
-          our lifes. we just need the right environment and beliefs so that we
-          can do just that.
-        </p>
-        <p>
-          With some softwares such as games our intent is to provide a unique
-          experience. It is all about the experience at the end of the day.
+          why shouldn't it be this way ? .. It should. Working is what we will
+          do most in our lifes. We just need the right environment and beliefs
+          so that we can do just that.
         </p>
       </div>
     </div>
