@@ -3,38 +3,38 @@
   border-radius: var(--card-border-radius);
 }
 
-.grid {
+.card .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
 }
 
-.grid > div {
+.card .grid > div {
   padding: var(--card-padding);
   height: 300px;
   cursor: pointer;
 }
 
-.grid > div:first-child {
+.card .grid > div:first-child {
   border-right: var(--card-border);
 }
 
-.grid > div:hover {
+.card .grid > div:hover {
   background-color: var(--card-hover-bg);
 }
 
-.title {
+.card .grid .title {
   color: var(--title);
   font-family: var(--heading);
   font-size: 1.4rem;
 }
 
-.wrapper .imgBox {
-  display: flex;
-  flex-direction: row;
-  padding: 0 20px 0 0;
-}
+@media (width < 700px) {
+  .card .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
 
-.wrapper .imgBox img {
-  margin-left: auto;
-  transform: scale(0.8);
+  .card .grid > div:first-child {
+    border-right: none;
+    border-bottom: var(--card-border);
+  }
 }
