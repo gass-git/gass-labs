@@ -22,13 +22,13 @@ export default function LatestNews({ data }: { data: News }) {
       <h1>LATEST</h1>
 
       <div className={S.card} onClick={() => setShowAll(!showAll)}>
-        <div className={S.leftBox}>
+        <div className={S.left}>
           {d.faIcon && (
             <FontAwesomeIcon icon={d.faIcon} className={S.coverIcon} />
           )}
         </div>
 
-        <div className={S.rightBox}>
+        <div className={S.right}>
           <div className={S.header}>
             <div className={S.leftItem}>
               <h2>{d.title}</h2>
