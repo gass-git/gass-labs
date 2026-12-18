@@ -1,3 +1,3 @@
 export const config = {
-  routerBasename: "/gass-labs",
+  basename: "/gass-labs/",
 };

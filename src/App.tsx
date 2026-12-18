@@ -6,7 +6,7 @@ import { config } from "./config";
 
 export default function App() {
   return (
-    <BrowserRouter basename={config.routerBasename}>
+    <BrowserRouter basename={config.basename}>
       <div className={S.top}>
         <Brand />
         <Nav showAboveWidth={600} />
