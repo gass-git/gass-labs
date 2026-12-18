@@ -4,6 +4,15 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "README.md"
+      - "LICENSE"
+      - "*.yml"
+      - "*.md"
+      - ".prettierignore"
+      - ".prettierr.json"
+      - "eslint.config.js"
+      - ".gitignore"
 
 permissions:
   contents: read
