@@ -3,36 +3,36 @@
   padding: 15px 42px 15px 45px;
 }
 
-.footer .leftWrapper {
+.footer .left {
   margin: 5px 0 0 0;
   flex: 1;
 }
 
-.footer .leftWrapper .brand {
+.footer .left .brand {
   color: rgba(255, 255, 255, 0.8);
   font-family: var(--oxanium);
 }
 
-.footer .leftWrapper .subBrand {
+.footer .left .underbrand {
   padding: 5px 0 0 0;
   color: rgba(255, 255, 255, 0.4);
   font-family: var(--mona-sans);
   font-size: 0.95rem;
 }
 
-.footer .iconsWrapper {
+.footer .right {
   display: flex;
   gap: 15px;
 }
 
-.footer .iconsWrapper .icon {
-  color: rgba(255, 255, 255, 0.8);
+.footer .right > * {
+  color: rgba(255, 255, 255, 0.7);
   font-size: 1.6rem;
   padding: 12px 10px 12px 10px;
   border-radius: 12px;
 }
 
-.footer .iconsWrapper .icon:hover {
+.footer .right > *:hover {
   background-color: rgba(255, 255, 255, 0.08);
   border-radius: 5px;
   cursor: pointer;
