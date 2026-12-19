@@ -1,10 +1,6 @@
 import S from "./styles/Footer.module.css";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faYoutube,
-  faTiktok,
-  faLinkedinIn,
-} from "@fortawesome/free-brands-svg-icons";
+import { faYoutube, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
 import { config } from "../config";
 
 export default function Footer() {
