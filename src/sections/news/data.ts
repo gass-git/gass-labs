@@ -17,8 +17,8 @@ export default function getNews(): News[] {
         `The main purpose of the site is to keep followers informed about our latest news, as well 
       as provide a place where we can bring together and showcase all of our products, activities, 
       and social media.`,
-        `We've been immersed in an endeavour for the last year, carefully building a mobile game like 
-      no other. One thing is for sure: there's nothing quite like it on the market. The ideas were 
+        `We've been immersed in an endeavour for the last year, carefully building a mobile game. 
+        One thing is for sure: there's nothing quite like it on the market. The ideas were 
       born out of pure creativity and genuine struggle, rather than recycled concepts used to 
       manufacture yet another generic game.`,
         `Is it fun? We think so, but ultimately, that will be for you to judge. Stay tuned!`,
