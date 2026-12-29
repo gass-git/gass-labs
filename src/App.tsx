@@ -1,7 +1,7 @@
 import { BrowserRouter } from "react-router";
 import S from "./App.module.css";
 import { Banner, Brand, Footer, Nav, MobileDrawer } from "./components";
-import { MountRouteSection } from "./router";
+import { MountRouteSection } from "./components";
 import { config } from "./config";
 import { useState } from "react";
 
@@ -24,9 +24,7 @@ export default function App() {
 
       <div className={S.page}>
         <Banner />
-        <div className={S.section}>
-          <MountRouteSection />
-        </div>
+        <MountRouteSection />
 
         <div className={S.footer}>
           <Footer />

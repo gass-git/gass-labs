@@ -25,11 +25,6 @@
   }
 }
 
-.section {
-  margin: 0 2.5rem 3.8rem 2.5rem;
-  min-height: 37.5rem;
-}
-
 .footer {
   height: auto;
   border-top: var(--main-container-border);
