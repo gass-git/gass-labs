@@ -9,8 +9,21 @@ type NavRoute = {
   name: string;
 };
 
-type ShowBelowWidth = { showBelowWidth: number };
-type ShowAboveWidth = { showAboveWidth: number };
+type HamburgerParams = {
+  showMobileDrawer: boolean;
+  setShowMobileDrawer: React.Dispatch<React.SetStateAction<boolean>>;
+};
+
+type NavParams = {
+  breakpoint: number;
+  showMobileDrawer: boolean;
+  setShowMobileDrawer: React.Dispatch<React.SetStateAction<boolean>>;
+};
+
+type MobileDrawerParams = {
+  show: boolean;
+  breakpoint: number;
+};
 
 interface Product {
   title: string;
@@ -39,7 +52,8 @@ export type {
   SectionBox,
   News,
   NavRoute,
-  ShowAboveWidth,
-  ShowBelowWidth,
+  HamburgerParams,
   NewsText,
+  NavParams,
+  MobileDrawerParams,
 };
