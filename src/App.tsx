@@ -1,13 +1,13 @@
 import { BrowserRouter } from "react-router";
 import S from "./App.module.css";
-import { Banner, Brand, Footer, Nav, MobileNav } from "./components";
+import { Banner, Brand, Footer, Nav, MobileDrawer } from "./components";
 import { MountRouteSection } from "./router";
 import { config } from "./config";
 import { useState } from "react";
 
 export default function App() {
   const breakpoint = 600;
-  const [showMobileNav, setShowMobileNav] = useState(false);
+  const [showMobileDrawer, setShowMobileDrawer] = useState(false);
 
   return (
     <BrowserRouter basename={config.basename}>
@@ -15,12 +15,12 @@ export default function App() {
         <Brand />
         <Nav
           breakpoint={breakpoint}
-          showMobileNav={showMobileNav}
-          setShowMobileNav={setShowMobileNav}
+          showMobileDrawer={showMobileDrawer}
+          setShowMobileDrawer={setShowMobileDrawer}
         />
       </div>
 
-      <MobileNav show={showMobileNav} breakpoint={breakpoint} />
+      <MobileDrawer show={showMobileDrawer} breakpoint={breakpoint} />
 
       <div className={S.page}>
         <Banner />

@@ -1,11 +1,11 @@
-.mobileNav {
+.mobileDrawer {
   display: flex;
   flex-direction: column;
   padding: 30px 0 30px 0;
   border-top: var(--main-container-border);
 }
 
-.mobileNav > div {
+.mobileDrawer > div {
   padding: 0.5rem 0 0.5rem 0;
   text-align: center;
   text-transform: uppercase;
@@ -14,16 +14,16 @@
   font-size: 1.5rem;
 }
 
-.mobileNav .selected {
+.mobileDrawer .selected {
   cursor: pointer;
   color: var(--nav-selected-font-color);
 }
 
-.mobileNav .hoverEffect {
+.mobileDrawer .hoverEffect {
   color: var(--nav-font-color);
 }
 
-.mobileNav .hoverEffect:hover {
+.mobileDrawer .hoverEffect:hover {
   cursor: pointer;
   color: var(--nav-hover-font-color);
 }

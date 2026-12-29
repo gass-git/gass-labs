@@ -1,10 +1,10 @@
 import { useNavigate, useLocation } from "react-router";
 import { navRoutes } from "../router";
 import type { NavRoute } from "../types";
-import S from "./styles/MobileNav.module.css";
+import S from "./styles/MobileDrawer.module.css";
 import useVW from "use-viewport-width";
 
-export default function MobileNav({ show, breakpoint }) {
+export default function MobileDrawer({ show, breakpoint }) {
   const navigate = useNavigate();
   const location = useLocation();
   const underBreakpoint = useVW(100) < breakpoint;
@@ -16,7 +16,7 @@ export default function MobileNav({ show, breakpoint }) {
   return (
     show &&
     underBreakpoint && (
-      <div className={S.mobileNav}>
+      <div className={S.mobileDrawer}>
         {navRoutes.map((navRoute) => (
           <div
             onClick={() => navigate(navRoute.path)}

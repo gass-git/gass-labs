@@ -5,7 +5,11 @@ import type { NavRoute } from "../types";
 import useVW from "use-viewport-width";
 import Hamburger from "./Hamburger";
 
-export default function Nav({ breakpoint, showMobileNav, setShowMobileNav }) {
+export default function Nav({
+  breakpoint,
+  showMobileDrawer,
+  setShowMobileDrawer,
+}) {
   const navigate = useNavigate();
   const location = useLocation();
   const underBreakpoint = useVW(100) < breakpoint;
@@ -16,8 +20,8 @@ export default function Nav({ breakpoint, showMobileNav, setShowMobileNav }) {
 
   return underBreakpoint ? (
     <Hamburger
-      showMobileNav={showMobileNav}
-      setShowMobileNav={setShowMobileNav}
+      showMobileDrawer={showMobileDrawer}
+      setShowMobileDrawer={setShowMobileDrawer}
     />
   ) : (
     <div className={S.nav}>
