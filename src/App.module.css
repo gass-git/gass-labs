@@ -3,7 +3,6 @@
   height: fit-content;
   justify-content: space-between;
   margin: var(--top-bar-margin);
-  padding: var(--top-bar-padding);
   color: var(--text);
 }
 
@@ -14,9 +13,14 @@
   border-radius: var(--main-container-border-radius);
 }
 
-@media (width < 850px) {
+@media (width < 910px) {
+  .top {
+    margin-top: 0;
+  }
   .page {
-    border: none;
+    border-radius: 0;
+    border-right: none;
+    border-left: none;
     background: none;
   }
 }

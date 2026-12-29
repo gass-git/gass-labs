@@ -1,0 +1,10 @@
+.hamburger {
+  margin-right: 20px;
+  margin-top: auto;
+  border: var(--btn-border);
+  border-radius: var(--btn-border-radius);
+  font-size: 1.8rem;
+  padding: 0.2rem;
+  height: fit-content;
+  color: var(--btn-font-color);
+}

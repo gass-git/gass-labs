@@ -1,31 +1,35 @@
 import S from "./styles/Nav.module.css";
 import { useNavigate, useLocation } from "react-router";
 import { navRoutes } from "../router";
-import type { NavRoute, ShowAboveWidth } from "../types";
+import type { NavRoute } from "../types";
 import useVW from "use-viewport-width";
+import Hamburger from "./Hamburger";
 
-export default function Nav({ showAboveWidth }: ShowAboveWidth) {
+export default function Nav({ breakpoint, showMobileNav, setShowMobileNav }) {
   const navigate = useNavigate();
   const location = useLocation();
-  const isAboveWidth = useVW(100) > showAboveWidth;
+  const underBreakpoint = useVW(100) < breakpoint;
 
   function handleClassName(navRoute: NavRoute) {
     return navRoute.path == location.pathname ? S.selected : S.hoverEffect;
   }
 
-  return (
-    isAboveWidth && (
-      <div className={S.nav}>
-        {navRoutes.map((navRoute) => (
-          <div
-            onClick={() => navigate(navRoute.path)}
-            className={handleClassName(navRoute)}
-            key={navRoute.path}
-          >
-            {navRoute.name}
-          </div>
-        ))}
-      </div>
-    )
+  return underBreakpoint ? (
+    <Hamburger
+      showMobileNav={showMobileNav}
+      setShowMobileNav={setShowMobileNav}
+    />
+  ) : (
+    <div className={S.nav}>
+      {navRoutes.map((navRoute) => (
+        <div
+          onClick={() => navigate(navRoute.path)}
+          className={handleClassName(navRoute)}
+          key={navRoute.path}
+        >
+          {navRoute.name}
+        </div>
+      ))}
+    </div>
   );
 }

@@ -9,8 +9,7 @@
   --oxanium: "Oxanium", sans-serif;
   --mona-sans: "Mona Sans", sans-serif;
 
-  --top-bar-padding: 0 1rem 0.6rem 1.5rem;
-  --top-bar-margin: 3rem 0 0.5rem 0;
+  --top-bar-margin: 3rem 1rem 1rem 1rem;
 
   --brand-font-family: "Oxanium", sans-serif;
   --brand-font-size: 2rem;
@@ -51,6 +50,10 @@
   --tag-font-size: 0.75rem;
   --tag-font-color: rgba(255, 255, 255, 0.6);
   --tag-padding: 0.3rem 0.6rem 0.1rem 0.6rem;
+
+  --btn-border: 1px solid rgba(255, 255, 255, 0.2);
+  --btn-border-radius: 0.3rem;
+  --btn-font-color: rgba(255, 255, 255, 0.6);
 }
 
 #root {
