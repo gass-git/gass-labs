@@ -20,7 +20,11 @@ export default function App() {
         />
       </div>
 
-      <MobileDrawer show={showMobileDrawer} breakpoint={breakpoint} />
+      <MobileDrawer
+        breakpoint={breakpoint}
+        show={showMobileDrawer}
+        setShow={setShowMobileDrawer}
+      />
 
       <div className={S.page}>
         <Banner />

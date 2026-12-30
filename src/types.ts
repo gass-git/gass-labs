@@ -21,8 +21,9 @@ type NavParams = {
 };
 
 type MobileDrawerParams = {
-  show: boolean;
   breakpoint: number;
+  show: boolean;
+  setShow: React.Dispatch<React.SetStateAction<boolean>>;
 };
 
 interface Product {

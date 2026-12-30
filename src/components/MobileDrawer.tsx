@@ -4,7 +4,11 @@ import type { MobileDrawerParams, NavRoute } from "../types";
 import S from "./styles/MobileDrawer.module.css";
 import useVW from "use-viewport-width";
 
-export default function MobileDrawer({ show, breakpoint }: MobileDrawerParams) {
+export default function MobileDrawer({
+  breakpoint,
+  show,
+  setShow,
+}: MobileDrawerParams) {
   const navigate = useNavigate();
   const location = useLocation();
   const underBreakpoint = useVW(100) < breakpoint;
@@ -13,13 +17,18 @@ export default function MobileDrawer({ show, breakpoint }: MobileDrawerParams) {
     return navRoute.path == location.pathname ? S.selected : S.hoverEffect;
   }
 
+  function handleClick(navRoute: NavRoute) {
+    navigate(navRoute.path);
+    setShow(false);
+  }
+
   return (
     show &&
     underBreakpoint && (
       <div className={S.mobileDrawer}>
         {navRoutes.map((navRoute) => (
           <div
-            onClick={() => navigate(navRoute.path)}
+            onClick={() => handleClick(navRoute)}
             className={handleClassName(navRoute)}
             key={navRoute.path}
           >
