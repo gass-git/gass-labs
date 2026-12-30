@@ -39,10 +39,16 @@
   }
 }
 
-@media (width <450px) {
+@media (width < 450px) {
+  .banner {
+    height: 240px;
+  }
+  .banner .left {
+    padding-top: 0;
+  }
   .banner .left img {
-    min-width: 200px;
-    min-height: auto;
+    min-width: 400px;
+    min-height: 270px;
   }
 }
 
