@@ -1,6 +1,6 @@
 .footer {
   display: flex;
-  padding: 15px 42px 15px 45px;
+  margin: var(--footer-margin);
 }
 
 .footer .left {
@@ -36,4 +36,10 @@
   background-color: rgba(255, 255, 255, 0.08);
   border-radius: 5px;
   cursor: pointer;
+}
+
+@media (width < 900px) {
+  .footer {
+    margin: var(--footer-margin-small-screens);
+  }
 }

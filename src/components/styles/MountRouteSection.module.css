@@ -1,4 +1,10 @@
 .section {
-  margin: 0 2.5rem 3.8rem 2.5rem;
-  min-height: 37.5rem;
+  margin: var(--section-margin);
+  min-height: var(--section-height);
+}
+
+@media (width <900px) {
+  .section {
+    margin: var(--section-margin-small-screens);
+  }
 }

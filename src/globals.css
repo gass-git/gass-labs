@@ -5,11 +5,22 @@
   --main-container-border: 1px solid rgba(255, 255, 255, 0.15);
   --main-container-border-radius: 0.6rem;
 
+  --section-margin: 0 2.5rem 3.8rem 2.5rem;
+  --section-height: 37.5rem;
+
+  /* 900px and under */
+  --section-margin-small-screens: 0 1rem 3.8rem 1rem;
+
   /* font families */
   --oxanium: "Oxanium", sans-serif;
   --mona-sans: "Mona Sans", sans-serif;
 
   --top-bar-margin: 3rem 1rem 1rem 1rem;
+
+  --footer-margin: 1rem 2.5rem 1rem 2.5rem;
+
+  /* 900px and under */
+  --footer-margin-small-screens: 1rem 1rem 1rem 1.3rem;
 
   --brand-font-family: "Oxanium", sans-serif;
   --brand-font-size: 2rem;
