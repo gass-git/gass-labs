@@ -27,9 +27,3 @@
 .brand:hover .name {
   color: var(--brand-hover-color);
 }
-
-@media (width < 600px) {
-  .brand {
-    margin: 0 0 0 20px;
-  }
-}
